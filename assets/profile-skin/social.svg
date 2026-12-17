@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="146" viewBox="0 0 840 146" role="img" aria-labelledby="engineering-passport-social-title engineering-passport-social-desc">
+  <title id="engineering-passport-social-title">Thilak Puthanikar (@ThilakPuthanikar) — Social Links [Engineering Passport]</title>
+  <desc id="engineering-passport-social-desc">Sanitized GitHub social links card rendered with Engineering Passport for data period 2025-12-18 to 2026-12-17.</desc>
+  <defs>
+<linearGradient id="engineering-passport-social-spine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#226192"/>
+      <stop offset="100%" stop-color="#EF8557"/>
+    </linearGradient>
+    <pattern id="engineering-passport-social-bg-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" stroke="#1A2945" stroke-width="0.8" stroke-opacity="0.45" fill="none"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="840" height="146" rx="14" fill="#0B1220" stroke="#243658" stroke-width="1.4"/>
+  <rect x="0" y="0" width="840" height="146" fill="url(#engineering-passport-social-bg-grid)"/>
+  <rect x="7" y="7" width="826" height="132" rx="10" fill="none" stroke="#226192" stroke-opacity="0.4" stroke-dasharray="6 3"/>
+  <rect x="13" y="14" width="7" height="118" rx="3.5" fill="url(#engineering-passport-social-spine)"/>
+  <text x="38" y="36" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#226192">CONNECT &amp; CHANNELS // @THILAKPUTHANIKAR</text>
+  <rect x="38" y="54" width="383" height="46" rx="8" fill="#111C33" stroke="#243658"/>
+  <rect x="38" y="54" width="4" height="46" rx="2" fill="#226192"/>
+  <text x="52" y="73" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#E6D5BD">GITHUB</text>
+  <text x="52" y="90" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#F1F5F9">@ThilakPuthanikar</text>
+  <rect x="433" y="54" width="383" height="46" rx="8" fill="#111C33" stroke="#243658"/>
+  <rect x="433" y="54" width="4" height="46" rx="2" fill="#EF8557"/>
+  <text x="447" y="73" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#E6D5BD">BANGALORE EXPLORER</text>
+  <text x="447" y="90" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#F1F5F9">thilakputhanikar.github.io/Bangalore-Explorer/</text>
+</svg>
