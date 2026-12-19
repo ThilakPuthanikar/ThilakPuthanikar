@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="94" viewBox="0 0 840 94" role="img" aria-labelledby="engineering-passport-footer-title engineering-passport-footer-desc">
   <title id="engineering-passport-footer-title">Thilak Puthanikar (@ThilakPuthanikar) — Profile Footer [Engineering Passport]</title>
-  <desc id="engineering-passport-footer-desc">Sanitized GitHub profile footer card rendered with Engineering Passport for data period 2025-12-19 to 2026-12-18.</desc>
+  <desc id="engineering-passport-footer-desc">Sanitized GitHub profile footer card rendered with Engineering Passport for data period 2025-12-20 to 2026-12-19.</desc>
   <defs>
 <linearGradient id="engineering-passport-footer-spine" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#226192"/>
@@ -16,5 +16,5 @@
   <rect x="13" y="14" width="7" height="66" rx="3.5" fill="url(#engineering-passport-footer-spine)"/>
   <text x="38" y="38" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">Generated automatically from verified GitHub profile data via profile-skin.</text>
   <text x="38" y="64" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#94A3B8">profile-skin // verified GitHub profile stats · template: Engineering Passport</text>
-  <text x="812" y="64" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#EF8557">2026-12-19 03:38</text>
+  <text x="812" y="64" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#EF8557">2026-12-19 10:54</text>
 </svg>
