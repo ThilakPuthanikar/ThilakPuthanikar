@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="326" viewBox="0 0 840 326" role="img" aria-labelledby="ep-overview-title ep-overview-desc">
   <title id="ep-overview-title">Thilak Puthanikar (@ThilakPuthanikar) — Overview [Engineering Passport]</title>
-  <desc id="ep-overview-desc">Sanitized GitHub overview card rendered with Engineering Passport for data period 2025-12-20 to 2026-12-19.</desc>
+  <desc id="ep-overview-desc">Sanitized GitHub overview card rendered with Engineering Passport for data period 2025-12-21 to 2026-12-20.</desc>
   <defs>
 <linearGradient id="ep-overview-spine" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#226192"/>
@@ -27,7 +27,7 @@
   <text x="52" y="138" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#94A3B8">Software &amp; Web Systems Builder</text>
   <line x1="52" y1="152" x2="346" y2="152" stroke="#243658"/>
   <text x="52" y="172" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#E6D5BD">ISSUANCE YEAR: 2024   FOLLOWERS: 0</text>
-  <text x="52" y="192" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#94A3B8">WINDOW: 2025-12-20 .. 2026-12-19</text>
+  <text x="52" y="192" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#94A3B8">WINDOW: 2025-12-21 .. 2026-12-20</text>
   <line x1="52" y1="205" x2="346" y2="205" stroke="#243658"/>
   <text x="52" y="226" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#94A3B8">Issues</text>
   <text x="52" y="248" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#F1F5F9">0 / 0</text>
@@ -45,8 +45,8 @@
   <rect x="600" y="54" width="212" height="24" rx="8" fill="#172542"/>
   <rect x="600" y="70" width="212" height="8" fill="#172542"/>
   <text x="612" y="70" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#E6D5BD">02 // 365D CONTRIBUTIONS</text>
-  <text x="612" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="700" fill="#F1F5F9">193</text>
-  <text x="612" y="142" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#94A3B8">208 lifetime</text>
+  <text x="612" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="700" fill="#F1F5F9">194</text>
+  <text x="612" y="142" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#94A3B8">209 lifetime</text>
   <rect x="378" y="168" width="212" height="104" rx="8" fill="#111C33" stroke="#243658"/>
   <rect x="378" y="168" width="212" height="24" rx="8" fill="#172542"/>
   <rect x="378" y="184" width="212" height="8" fill="#172542"/>
@@ -57,9 +57,9 @@
   <rect x="600" y="168" width="212" height="24" rx="8" fill="#172542"/>
   <rect x="600" y="184" width="212" height="8" fill="#172542"/>
   <text x="612" y="184" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#E6D5BD">04 // ACTIVE DAYS</text>
-  <text x="612" y="232" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="700" fill="#F1F5F9">59</text>
+  <text x="612" y="232" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="700" fill="#F1F5F9">60</text>
   <text x="612" y="256" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#94A3B8">Best streak 8d</text>
   <line x1="34" y1="288" x2="814" y2="288" stroke="#243658" stroke-width="1"/>
   <text x="36" y="306" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.2" fill="#94A3B8">P&lt;GH&lt;&lt;THILAKPUTHANIKAR&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</text>
-  <text x="814" y="306" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#E6D5BD">2026-12-20 02:57</text>
+  <text x="814" y="306" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#E6D5BD">2026-12-20 10:44</text>
 </svg>
