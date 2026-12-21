@@ -6,9 +6,13 @@
 
 <h3 align="center">01 // Engineering Dossier</h3>
 
-Building practical web applications, interactive browser experiences, and self-owned automation systems on GitHub.
-
 Focused on clean JavaScript and TypeScript engineering, deterministic SVG visualization, and reliable developer tooling.
+
+---
+
+<h3 align="center">01B // About the Builder</h3>
+
+<p align="center">Building practical web applications, interactive browser experiences, and self-owned automation systems on GitHub.</p>
 
 ---
 
@@ -83,7 +87,7 @@ Focused on clean JavaScript and TypeScript engineering, deterministic SVG visual
   <img src="./assets/profile-skin/social.svg" alt="Thilak Puthanikar Social Channels" width="100%" />
 </p>
 
-<p align="center"><a href="https://github.com/ThilakPuthanikar"><strong>GitHub</strong></a> &nbsp;·&nbsp; <a href="https://thilakputhanikar.github.io/Bangalore-Explorer/"><strong>Bangalore Explorer</strong></a></p>
+<p align="center"><a href="https://github.com/ThilakPuthanikar"><strong>GitHub</strong></a> &nbsp;·&nbsp; <a href="https://thilak.is-a.dev"><strong>Portfolio</strong></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/thilak-puthanikar-7a1148387"><strong>LinkedIn</strong></a> &nbsp;·&nbsp; <a href="https://www.instagram.com/thilak_vp_69"><strong>Instagram</strong></a> &nbsp;·&nbsp; <a href="https://thilakputhanikar.github.io/Bangalore-Explorer/"><strong>Bangalore Explorer</strong></a> &nbsp;·&nbsp; <a href="mailto:thilakvp@gmail.com"><strong>Email</strong></a></p>
 
 ---
 
@@ -91,4 +95,6 @@ Focused on clean JavaScript and TypeScript engineering, deterministic SVG visual
   <img src="./assets/profile-skin/footer.svg" alt="Thilak Puthanikar Footer" width="100%" />
 </p>
 
-<p align="center"><sub><code>PASSPORT // ENGINEERING-PASSPORT</code> · Verified aggregate snapshot · 2026-12-20</sub></p>
+<p align="center"><a href="https://github.com/ThilakPuthanikar"><strong>GitHub</strong></a> &nbsp;·&nbsp; <a href="https://thilak.is-a.dev"><strong>Portfolio</strong></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/thilak-puthanikar-7a1148387"><strong>LinkedIn</strong></a> &nbsp;·&nbsp; <a href="https://www.instagram.com/thilak_vp_69"><strong>Instagram</strong></a> &nbsp;·&nbsp; <a href="https://thilakputhanikar.github.io/Bangalore-Explorer/"><strong>Bangalore Explorer</strong></a> &nbsp;·&nbsp; <a href="mailto:thilakvp@gmail.com"><strong>Email</strong></a></p>
+
+<p align="center"><sub><code>PASSPORT // ENGINEERING-PASSPORT</code> · Verified aggregate snapshot · 2026-12-21</sub></p>
