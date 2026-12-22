@@ -1,73 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="326" viewBox="0 0 840 326" role="img" aria-labelledby="ep-insights-title ep-insights-desc">
-  <title id="ep-insights-title">Thilak Puthanikar (@ThilakPuthanikar) — Development Insights [Engineering Passport]</title>
-  <desc id="ep-insights-desc">Sanitized GitHub development insights card rendered with Engineering Passport for data period 2025-12-23 to 2026-12-22.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="326" viewBox="0 0 840 326" role="img" aria-labelledby="nm-insights-title nm-insights-desc">
+  <title id="nm-insights-title">Thilak Puthanikar (@ThilakPuthanikar) — Development Insights [Nordic Minimal]</title>
+  <desc id="nm-insights-desc">Sanitized GitHub development insights card rendered with Nordic Minimal for data period 2025-12-23 to 2026-12-22.</desc>
   <defs>
-<linearGradient id="ep-insights-spine" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#226192"/>
-      <stop offset="100%" stop-color="#EF8557"/>
+    <linearGradient id="nm-insights-area-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5B8E7D" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#5B8E7D" stop-opacity="0.02"/>
     </linearGradient>
-    <pattern id="ep-insights-bg-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" stroke="#1A2945" stroke-width="0.8" stroke-opacity="0.45" fill="none"/>
-    </pattern>
   </defs>
-  <rect x="0" y="0" width="840" height="326" rx="14" fill="#0B1220"/>
-  <rect x="0" y="0" width="840" height="326" fill="url(#ep-insights-bg-grid)"/>
-  <rect x="1" y="1" width="838" height="324" rx="13" fill="none" stroke="#243658" stroke-width="1.5"/>
-  <rect x="8" y="8" width="824" height="310" rx="10" fill="none" stroke="#226192" stroke-opacity="0.45" stroke-width="0.75" stroke-dasharray="6 3"/>
-  <rect x="14" y="16" width="8" height="294" rx="4" fill="url(#ep-insights-spine)"/>
-  <text x="36" y="34" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#E6D5BD">ENGINEERING PASSPORT // DEVELOPMENT INSIGHTS</text>
-  <rect x="632" y="20" width="182" height="22" rx="4" fill="#111C33" stroke="#243658"/>
-  <text x="723" y="35" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#EF8557">DOC GH-2024-THILAK</text>
-  <rect x="36" y="54" width="460" height="222" rx="8" fill="#111C33" stroke="#243658"/>
-  <text x="52" y="76" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#E6D5BD">12-MONTH ACTIVITY CADENCE</text>
+  <rect x="0" y="0" width="840" height="326" rx="12" fill="#F5F7FA"/>
+  <rect x="14" y="14" width="812" height="298" rx="10" fill="#FFFFFF" stroke="#DCE3EC" stroke-width="1"/>
+  <text x="44" y="48" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="2" fill="#5B8E7D">INSIGHTS &amp; MOMENTUM</text>
+  <text x="796" y="48" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#6E7B8B">@ThilakPuthanikar</text>
+  <line x1="44" y1="60" x2="796" y2="60" stroke="#DCE3EC"/>
   <g>
-    <line x1="52" y1="198.5" x2="480" y2="198.5" stroke="#243658" stroke-width="1" stroke-dasharray="3 3"/>
-    <line x1="52" y1="163.0" x2="480" y2="163.0" stroke="#243658" stroke-width="1" stroke-dasharray="3 3"/>
-    <line x1="52" y1="127.5" x2="480" y2="127.5" stroke="#243658" stroke-width="1" stroke-dasharray="3 3"/>
-    <line x1="52" y1="92.0" x2="480" y2="92.0" stroke="#243658" stroke-width="1" stroke-dasharray="3 3"/>
-    <line x1="52" y1="234" x2="480" y2="234" stroke="#243658" stroke-width="1"/>
-    <rect x="59.5" y="232.0" width="20.7" height="2.0" rx="3" fill="#226192"/>
-    <text x="69.8" y="250" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#94A3B8">Jan</text>
-    <rect x="95.2" y="232.0" width="20.7" height="2.0" rx="3" fill="#226192"/>
-    <text x="105.5" y="250" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#94A3B8">Feb</text>
-    <rect x="130.8" y="232.0" width="20.7" height="2.0" rx="3" fill="#226192"/>
-    <text x="141.2" y="250" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#94A3B8">Mar</text>
-    <rect x="166.5" y="232.0" width="20.7" height="2.0" rx="3" fill="#226192"/>
-    <text x="176.8" y="250" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#94A3B8">Apr</text>
-    <rect x="202.2" y="232.0" width="20.7" height="2.0" rx="3" fill="#226192"/>
-    <text x="212.5" y="250" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#94A3B8">May</text>
-    <rect x="237.8" y="232.0" width="20.7" height="2.0" rx="3" fill="#226192"/>
-    <text x="248.2" y="250" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#94A3B8">Jun</text>
-    <rect x="273.5" y="132.2" width="20.7" height="101.8" rx="3" fill="#226192"/>
-    <text x="283.8" y="250" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#94A3B8">Jul</text>
-    <rect x="309.2" y="134.6" width="20.7" height="99.4" rx="3" fill="#226192"/>
-    <text x="319.5" y="250" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#94A3B8">Aug</text>
-    <rect x="344.8" y="219.8" width="20.7" height="14.2" rx="3" fill="#226192"/>
-    <text x="355.2" y="250" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#94A3B8">Sep</text>
-    <rect x="380.5" y="191.4" width="20.7" height="42.6" rx="3" fill="#226192"/>
-    <text x="390.8" y="250" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#94A3B8">Oct</text>
-    <rect x="416.2" y="92.0" width="20.7" height="142.0" rx="3" fill="#EF8557"/>
-    <text x="426.5" y="250" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#94A3B8">Nov</text>
-    <rect x="451.8" y="141.7" width="20.7" height="92.3" rx="3" fill="#226192"/>
-    <text x="462.2" y="250" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#94A3B8">Dec</text>
+    <line x1="44" y1="230" x2="514" y2="230" stroke="#DCE3EC" stroke-width="1"/>
+    <path d="M 44.0 230.0 L 86.7 230.0 L 129.5 230.0 L 172.2 230.0 L 214.9 230.0 L 257.6 230.0 L 300.4 134.0 L 343.1 136.2 L 385.8 216.6 L 428.5 189.8 L 471.3 96.0 L 514.0 140.7 L 514.0 230 L 44.0 230 Z" fill="url(#nm-insights-area-grad)"/>
+    <path d="M 44.0 230.0 L 86.7 230.0 L 129.5 230.0 L 172.2 230.0 L 214.9 230.0 L 257.6 230.0 L 300.4 134.0 L 343.1 136.2 L 385.8 216.6 L 428.5 189.8 L 471.3 96.0 L 514.0 140.7" fill="none" stroke="#5B8E7D" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="44.0" cy="230.0" r="3.2" fill="#5B8E7D"/>
+    <text x="44.0" y="246" text-anchor="start" font-family="&apos;Segoe UI&apos;, -apple-system, BlinkMacSystemFont, &apos;Helvetica Neue&apos;, Arial, sans-serif" font-size="10" fill="#6E7B8B">Jan</text>
+    <circle cx="86.7" cy="230.0" r="3.2" fill="#5B8E7D"/>
+    <circle cx="129.5" cy="230.0" r="3.2" fill="#5B8E7D"/>
+    <text x="129.5" y="246" text-anchor="middle" font-family="&apos;Segoe UI&apos;, -apple-system, BlinkMacSystemFont, &apos;Helvetica Neue&apos;, Arial, sans-serif" font-size="10" fill="#6E7B8B">Mar</text>
+    <circle cx="172.2" cy="230.0" r="3.2" fill="#5B8E7D"/>
+    <circle cx="214.9" cy="230.0" r="3.2" fill="#5B8E7D"/>
+    <text x="214.9" y="246" text-anchor="middle" font-family="&apos;Segoe UI&apos;, -apple-system, BlinkMacSystemFont, &apos;Helvetica Neue&apos;, Arial, sans-serif" font-size="10" fill="#6E7B8B">May</text>
+    <circle cx="257.6" cy="230.0" r="3.2" fill="#5B8E7D"/>
+    <circle cx="300.4" cy="134.0" r="3.2" fill="#5B8E7D"/>
+    <text x="300.4" y="246" text-anchor="middle" font-family="&apos;Segoe UI&apos;, -apple-system, BlinkMacSystemFont, &apos;Helvetica Neue&apos;, Arial, sans-serif" font-size="10" fill="#6E7B8B">Jul</text>
+    <circle cx="343.1" cy="136.2" r="3.2" fill="#5B8E7D"/>
+    <circle cx="385.8" cy="216.6" r="3.2" fill="#5B8E7D"/>
+    <text x="385.8" y="246" text-anchor="middle" font-family="&apos;Segoe UI&apos;, -apple-system, BlinkMacSystemFont, &apos;Helvetica Neue&apos;, Arial, sans-serif" font-size="10" fill="#6E7B8B">Sep</text>
+    <circle cx="428.5" cy="189.8" r="3.2" fill="#5B8E7D"/>
+    <circle cx="471.3" cy="96.0" r="3.2" fill="#5B8E7D"/>
+    <text x="471.3" y="96.0" text-anchor="middle" font-family="&apos;Segoe UI&apos;, -apple-system, BlinkMacSystemFont, &apos;Helvetica Neue&apos;, Arial, sans-serif" font-size="10" font-weight="600" fill="#5B8E7D">60</text>
+    <text x="471.3" y="246" text-anchor="middle" font-family="&apos;Segoe UI&apos;, -apple-system, BlinkMacSystemFont, &apos;Helvetica Neue&apos;, Arial, sans-serif" font-size="10" fill="#6E7B8B">Nov</text>
+    <circle cx="514.0" cy="140.7" r="3.2" fill="#5B8E7D"/>
+    <text x="514.0" y="246" text-anchor="end" font-family="&apos;Segoe UI&apos;, -apple-system, BlinkMacSystemFont, &apos;Helvetica Neue&apos;, Arial, sans-serif" font-size="10" fill="#6E7B8B">Dec</text>
   </g>
-  <rect x="510" y="54" width="302" height="50" rx="6" fill="#111C33" stroke="#243658"/>
-  <text x="524" y="73" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#E6D5BD">PEAK MONTH</text>
-  <text x="798" y="75" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F1F5F9">2026-11 (60)</text>
-  <text x="524" y="93" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#94A3B8">Highest 365d monthly output</text>
-  <rect x="510" y="111" width="302" height="50" rx="6" fill="#111C33" stroke="#243658"/>
-  <text x="524" y="130" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#E6D5BD">PEAK WEEKDAY</text>
-  <text x="798" y="132" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F1F5F9">Wednesday</text>
-  <text x="524" y="150" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#94A3B8">40 contributions</text>
-  <rect x="510" y="168" width="302" height="50" rx="6" fill="#111C33" stroke="#243658"/>
-  <text x="524" y="187" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#E6D5BD">MOM ACTIVITY</text>
-  <text x="798" y="189" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F1F5F9">+233.3%</text>
-  <text x="524" y="207" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#94A3B8">Trend: up</text>
-  <rect x="510" y="225" width="302" height="50" rx="6" fill="#111C33" stroke="#243658"/>
-  <text x="524" y="244" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#E6D5BD">SNAPSHOT DELTA</text>
-  <text x="798" y="246" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F1F5F9">Active</text>
-  <text x="524" y="264" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#94A3B8">+0 stars · +0 repos</text>
-  <line x1="34" y1="288" x2="814" y2="288" stroke="#243658" stroke-width="1"/>
-  <text x="36" y="306" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.2" fill="#94A3B8">P&lt;GH&lt;&lt;THILAKPUTHANIKAR&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</text>
-  <text x="814" y="306" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#E6D5BD">2026-12-22 06:15</text>
+  <line x1="534" y1="84" x2="534" y2="262" stroke="#DCE3EC"/>
+  <text x="554" y="96" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" letter-spacing="1" fill="#6E7B8B">PEAK MONTH</text>
+  <text x="554" y="116" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#202A35">2026-11 (60)</text>
+  <text x="796" y="116" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#5B8E7D">Highest 365d monthly ou…</text>
+  <text x="554" y="142" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" letter-spacing="1" fill="#6E7B8B">PEAK WEEKDAY</text>
+  <text x="554" y="162" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#202A35">Wednesday</text>
+  <text x="796" y="162" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#5B8E7D">40 contributions</text>
+  <text x="554" y="188" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" letter-spacing="1" fill="#6E7B8B">MOM ACTIVITY</text>
+  <text x="554" y="208" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#202A35">+233.3%</text>
+  <text x="796" y="208" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#5B8E7D">Trend: up</text>
+  <text x="554" y="234" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" letter-spacing="1" fill="#6E7B8B">SNAPSHOT DELTA</text>
+  <text x="554" y="254" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#202A35">Active</text>
+  <text x="796" y="254" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#5B8E7D">+0 stars · +0 repos</text>
+  <line x1="44" y1="280" x2="796" y2="280" stroke="#DCE3EC"/>
+  <text x="44" y="299" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#6E7B8B">profile-skin // verified GitHub profile s…</text>
+  <text x="796" y="299" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#6E7B8B">2026-12-22 19:46</text>
 </svg>

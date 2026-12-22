@@ -1,27 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="216" viewBox="0 0 840 216" role="img" aria-labelledby="engineering-passport-hero-title engineering-passport-hero-desc">
-  <title id="engineering-passport-hero-title">Thilak Puthanikar (@ThilakPuthanikar) — Profile Hero [Engineering Passport]</title>
-  <desc id="engineering-passport-hero-desc">Sanitized GitHub profile hero card rendered with Engineering Passport for data period 2025-12-23 to 2026-12-22.</desc>
-  <defs>
-<linearGradient id="engineering-passport-hero-spine" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#226192"/>
-      <stop offset="100%" stop-color="#EF8557"/>
-    </linearGradient>
-    <pattern id="engineering-passport-hero-bg-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" stroke="#1A2945" stroke-width="0.8" stroke-opacity="0.45" fill="none"/>
-    </pattern>
-  </defs>
-  <rect x="0" y="0" width="840" height="216" rx="14" fill="#0B1220" stroke="#243658" stroke-width="1.4"/>
-  <rect x="0" y="0" width="840" height="216" fill="url(#engineering-passport-hero-bg-grid)"/>
-  <rect x="7" y="7" width="826" height="202" rx="10" fill="none" stroke="#226192" stroke-opacity="0.4" stroke-dasharray="6 3"/>
-  <rect x="13" y="14" width="7" height="188" rx="3.5" fill="url(#engineering-passport-hero-spine)"/>
-  <circle cx="70" cy="82" r="28" fill="#172542" stroke="#EF8557" stroke-width="1.6"/>
-  <text x="70" y="89" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#EF8557">TP</text>
-  <text x="116" y="72" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#F1F5F9">Thilak Puthanikar</text>
-  <text x="116" y="95" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#226192">@ThilakPuthanikar · Software &amp; Web Systems Builder</text>
-  <rect x="650" y="24" width="162" height="24" rx="8" fill="#111C33" stroke="#243658"/>
-  <text x="731" y="40" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#EF8557">DOC GH-2024-THILAK</text>
-  <line x1="38" y1="124" x2="812" y2="124" stroke="#243658"/>
-  <text x="38" y="148" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#F1F5F9">Building interactive web applications, developer tools, and automated workflows in JavaScript,</text>
-  <text x="38" y="167" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#F1F5F9">TypeScript, CSS, and HTML.</text>
-  <text x="38" y="194" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#94A3B8">PUBLIC REPOS: 4  ·  TOP LANGUAGE: TypeScript</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="216" viewBox="0 0 840 216" role="img" aria-labelledby="nordic-minimal-hero-title nordic-minimal-hero-desc">
+  <title id="nordic-minimal-hero-title">Thilak Puthanikar (@ThilakPuthanikar) — Profile Hero [Nordic Minimal]</title>
+  <desc id="nordic-minimal-hero-desc">Sanitized GitHub profile hero card rendered with Nordic Minimal for data period 2025-12-23 to 2026-12-22.</desc>
+  <rect x="0" y="0" width="840" height="216" rx="12" fill="#F5F7FA"/>
+  <rect x="12" y="12" width="816" height="192" rx="10" fill="#FFFFFF" stroke="#DCE3EC"/>
+  <text x="44" y="48" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="2" fill="#5B8E7D">NORDIC MINIMAL // @ThilakPuthanikar</text>
+  <text x="44" y="90" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="700" fill="#202A35">Thilak Puthanikar</text>
+  <text x="44" y="118" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#34495E">Software &amp; Web Systems Builder</text>
+  <text x="44" y="146" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#6E7B8B">Building interactive web applications, developer tools, and automated workflows in JavaScript,</text>
+  <text x="44" y="164" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#6E7B8B">TypeScript, CSS, and HTML.</text>
+  <text x="44" y="192" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#6E7B8B">Since 2024  ·  4 Public Repos  ·  Top: TypeScript</text>
 </svg>

@@ -1,74 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="326" viewBox="0 0 840 326" role="img" aria-labelledby="ep-languages-title ep-languages-desc">
-  <title id="ep-languages-title">Thilak Puthanikar (@ThilakPuthanikar) — Programming Languages [Engineering Passport]</title>
-  <desc id="ep-languages-desc">Sanitized GitHub programming languages card rendered with Engineering Passport for data period 2025-12-23 to 2026-12-22.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="326" viewBox="0 0 840 326" role="img" aria-labelledby="nm-languages-title nm-languages-desc">
+  <title id="nm-languages-title">Thilak Puthanikar (@ThilakPuthanikar) — Programming Languages [Nordic Minimal]</title>
+  <desc id="nm-languages-desc">Sanitized GitHub programming languages card rendered with Nordic Minimal for data period 2025-12-23 to 2026-12-22.</desc>
   <defs>
-<linearGradient id="ep-languages-spine" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#226192"/>
-      <stop offset="100%" stop-color="#EF8557"/>
-    </linearGradient>
-    <pattern id="ep-languages-bg-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" stroke="#1A2945" stroke-width="0.8" stroke-opacity="0.45" fill="none"/>
-    </pattern>
-    <clipPath id="ep-languages-lang-bar-clip">
-      <rect x="48" y="78" width="752" height="14" rx="5"/>
+    <clipPath id="nm-lang-lang-bar-clip">
+      <rect x="44" y="94" width="752" height="8" rx="4"/>
     </clipPath>
   </defs>
-  <rect x="0" y="0" width="840" height="326" rx="14" fill="#0B1220"/>
-  <rect x="0" y="0" width="840" height="326" fill="url(#ep-languages-bg-grid)"/>
-  <rect x="1" y="1" width="838" height="324" rx="13" fill="none" stroke="#243658" stroke-width="1.5"/>
-  <rect x="8" y="8" width="824" height="310" rx="10" fill="none" stroke="#226192" stroke-opacity="0.45" stroke-width="0.75" stroke-dasharray="6 3"/>
-  <rect x="14" y="16" width="8" height="294" rx="4" fill="url(#ep-languages-spine)"/>
-  <text x="36" y="34" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#E6D5BD">ENGINEERING PASSPORT // LANGUAGE CLEARANCE</text>
-  <rect x="632" y="20" width="182" height="22" rx="4" fill="#111C33" stroke="#243658"/>
-  <text x="723" y="35" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#EF8557">DOC GH-2024-THILAK</text>
-  <rect x="36" y="54" width="776" height="222" rx="8" fill="#111C33" stroke="#243658"/>
-  <text x="48" y="70" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#E6D5BD">LINGUIST BYTE ALLOCATION (FORKS EXCLUDED: YES)</text>
-  <g clip-path="url(#ep-languages-lang-bar-clip)">
-    <rect x="48" y="78" width="752" height="14" fill="#172542"/>
-    <rect x="48.0" y="78" width="379.8" height="14" fill="#3178c6"/>
-    <rect x="427.8" y="78" width="168.4" height="14" fill="#e34c26"/>
-    <rect x="596.2" y="78" width="88.7" height="14" fill="#3572A5"/>
-    <rect x="684.9" y="78" width="65.4" height="14" fill="#f1e05a"/>
-    <rect x="750.4" y="78" width="24.1" height="14" fill="#663399"/>
-    <rect x="774.4" y="78" width="15.8" height="14" fill="#4F5D95"/>
-    <rect x="790.2" y="78" width="9.8" height="14" fill="#94A3B8"/>
+  <rect x="0" y="0" width="840" height="326" rx="12" fill="#F5F7FA"/>
+  <rect x="14" y="14" width="812" height="298" rx="10" fill="#FFFFFF" stroke="#DCE3EC" stroke-width="1"/>
+  <text x="44" y="48" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="2" fill="#5B8E7D">LANGUAGE DISTRIBUTION</text>
+  <text x="796" y="48" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#6E7B8B">@ThilakPuthanikar</text>
+  <line x1="44" y1="60" x2="796" y2="60" stroke="#DCE3EC"/>
+  <g clip-path="url(#nm-lang-lang-bar-clip)">
+    <rect x="44" y="94" width="752" height="8" fill="#F1F5F9"/>
+    <rect x="44.0" y="94" width="379.8" height="8" fill="#3178c6"/>
+    <rect x="423.8" y="94" width="168.4" height="8" fill="#e34c26"/>
+    <rect x="592.2" y="94" width="88.7" height="8" fill="#3572A5"/>
+    <rect x="680.9" y="94" width="65.4" height="8" fill="#f1e05a"/>
+    <rect x="746.4" y="94" width="24.1" height="8" fill="#663399"/>
+    <rect x="770.4" y="94" width="15.8" height="8" fill="#4F5D95"/>
+    <rect x="786.2" y="94" width="9.8" height="8" fill="#64748B"/>
   </g>
-  <rect x="48" y="114" width="368" height="30" rx="5" fill="#172542" stroke="#243658"/>
-  <circle cx="64" cy="129" r="5" fill="#3178c6"/>
-  <text x="78" y="133" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9">TypeScript</text>
-  <text x="326" y="133" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#94A3B8">3.6 MB</text>
-  <text x="402" y="133" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#E6D5BD">50.5%</text>
-  <rect x="432" y="114" width="368" height="30" rx="5" fill="#172542" stroke="#243658"/>
-  <circle cx="448" cy="129" r="5" fill="#e34c26"/>
-  <text x="462" y="133" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9">HTML</text>
-  <text x="710" y="133" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#94A3B8">1.6 MB</text>
-  <text x="786" y="133" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#E6D5BD">22.4%</text>
-  <rect x="48" y="152" width="368" height="30" rx="5" fill="#172542" stroke="#243658"/>
-  <circle cx="64" cy="167" r="5" fill="#3572A5"/>
-  <text x="78" y="171" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9">Python</text>
-  <text x="326" y="171" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#94A3B8">853.7 KB</text>
-  <text x="402" y="171" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#E6D5BD">11.8%</text>
-  <rect x="432" y="152" width="368" height="30" rx="5" fill="#172542" stroke="#243658"/>
-  <circle cx="448" cy="167" r="5" fill="#f1e05a"/>
-  <text x="462" y="171" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9">JavaScript</text>
-  <text x="710" y="171" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#94A3B8">634.7 KB</text>
-  <text x="786" y="171" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#E6D5BD">8.7%</text>
-  <rect x="48" y="190" width="368" height="30" rx="5" fill="#172542" stroke="#243658"/>
-  <circle cx="64" cy="205" r="5" fill="#663399"/>
-  <text x="78" y="209" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9">CSS</text>
-  <text x="326" y="209" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#94A3B8">233.8 KB</text>
-  <text x="402" y="209" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#E6D5BD">3.2%</text>
-  <rect x="432" y="190" width="368" height="30" rx="5" fill="#172542" stroke="#243658"/>
-  <circle cx="448" cy="205" r="5" fill="#4F5D95"/>
-  <text x="462" y="209" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9">PHP</text>
-  <text x="710" y="209" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#94A3B8">150.9 KB</text>
-  <text x="786" y="209" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#E6D5BD">2.1%</text>
-  <rect x="48" y="228" width="368" height="30" rx="5" fill="#172542" stroke="#243658"/>
-  <circle cx="64" cy="243" r="5" fill="#94A3B8"/>
-  <text x="78" y="247" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9">Other</text>
-  <text x="326" y="247" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#94A3B8">95.4 KB</text>
-  <text x="402" y="247" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#E6D5BD">1.3%</text>
-  <line x1="34" y1="288" x2="814" y2="288" stroke="#243658" stroke-width="1"/>
-  <text x="36" y="306" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.2" fill="#94A3B8">P&lt;GH&lt;&lt;THILAKPUTHANIKAR&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</text>
-  <text x="814" y="306" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#E6D5BD">2026-12-22 06:15</text>
+  <circle cx="49" cy="138" r="5" fill="#3178c6"/>
+  <text x="64" y="142" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#202A35">TypeScript</text>
+  <text x="310" y="142" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#6E7B8B">3.6 MB</text>
+  <text x="400" y="142" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#34495E">50.5%</text>
+  <line x1="44" y1="156" x2="400" y2="156" stroke="#E8EEF5"/>
+  <circle cx="437" cy="138" r="5" fill="#e34c26"/>
+  <text x="452" y="142" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#202A35">HTML</text>
+  <text x="698" y="142" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#6E7B8B">1.6 MB</text>
+  <text x="788" y="142" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#34495E">22.4%</text>
+  <line x1="432" y1="156" x2="788" y2="156" stroke="#E8EEF5"/>
+  <circle cx="49" cy="180" r="5" fill="#3572A5"/>
+  <text x="64" y="184" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#202A35">Python</text>
+  <text x="310" y="184" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#6E7B8B">853.7 KB</text>
+  <text x="400" y="184" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#34495E">11.8%</text>
+  <line x1="44" y1="198" x2="400" y2="198" stroke="#E8EEF5"/>
+  <circle cx="437" cy="180" r="5" fill="#f1e05a"/>
+  <text x="452" y="184" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#202A35">JavaScript</text>
+  <text x="698" y="184" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#6E7B8B">634.7 KB</text>
+  <text x="788" y="184" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#34495E">8.7%</text>
+  <line x1="432" y1="198" x2="788" y2="198" stroke="#E8EEF5"/>
+  <circle cx="49" cy="222" r="5" fill="#663399"/>
+  <text x="64" y="226" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#202A35">CSS</text>
+  <text x="310" y="226" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#6E7B8B">233.8 KB</text>
+  <text x="400" y="226" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#34495E">3.2%</text>
+  <line x1="44" y1="240" x2="400" y2="240" stroke="#E8EEF5"/>
+  <circle cx="437" cy="222" r="5" fill="#4F5D95"/>
+  <text x="452" y="226" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#202A35">PHP</text>
+  <text x="698" y="226" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#6E7B8B">150.9 KB</text>
+  <text x="788" y="226" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#34495E">2.1%</text>
+  <line x1="432" y1="240" x2="788" y2="240" stroke="#E8EEF5"/>
+  <circle cx="49" cy="264" r="5" fill="#64748B"/>
+  <text x="64" y="268" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#202A35">Other</text>
+  <text x="310" y="268" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#6E7B8B">95.4 KB</text>
+  <text x="400" y="268" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#34495E">1.3%</text>
+  <line x1="44" y1="282" x2="400" y2="282" stroke="#E8EEF5"/>
+  <line x1="44" y1="280" x2="796" y2="280" stroke="#DCE3EC"/>
+  <text x="44" y="299" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#6E7B8B">profile-skin // verified GitHub profile s…</text>
+  <text x="796" y="299" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#6E7B8B">2026-12-22 19:46</text>
 </svg>
