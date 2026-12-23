@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-23T16:44:18.327Z",
+  "templateId": "nordic-minimal",
+  "themeId": "arctic",
+  "assetLayout": "typed",
+  "readmePublishMode": "full",
+  "assets": [
+    {
+      "path": "avatars/avatar-monochrome.png",
+      "kind": "png",
+      "sha256": "4abfb29570acb94e0b932694c4bc59d4fbc88fdb1d74cafe5111cc298fb0a959",
+      "bytes": 70233
+    },
+    {
+      "path": "gif/companion-studio.gif",
+      "kind": "gif",
+      "sha256": "799664c9ed37d25c51d47308760df9078c5f3d35b5a3d3a7da518e390c43af25",
+      "bytes": 318182
+    },
+    {
+      "path": "gif/creative-project-map.gif",
+      "kind": "gif",
+      "sha256": "4c923f8ecbc5623814d012193af168ee2cf53790bc6084866062122de40680c2",
+      "bytes": 214597
+    },
+    {
+      "path": "svg/contributions.svg",
+      "kind": "svg",
+      "sha256": "6096a745c8b1dbc30ff0fe5ee5ed488ed905f5c1cf76c16be45874109147c787",
+      "bytes": 32401
+    },
+    {
+      "path": "svg/evolution.svg",
+      "kind": "svg",
+      "sha256": "cee212fa8ac5095fbcf66806d4001622d715c214c15a48ecb9899c6bb7a24bd3",
+      "bytes": 10286
+    },
+    {
+      "path": "svg/featured-projects.svg",
+      "kind": "svg",
+      "sha256": "46d0dd602c3e9d4c54b5b756d636a0443bc2379e077a054055f31bc28ce5a71b",
+      "bytes": 4367
+    },
+    {
+      "path": "svg/footer.svg",
+      "kind": "svg",
+      "sha256": "c52b6e435900ca17f2c2ae9a069892249a0d1c87438edab0f24d198c06bb2339",
+      "bytes": 7022
+    },
+    {
+      "path": "svg/hero.svg",
+      "kind": "svg",
+      "sha256": "c9873f07adf645031afc54ea5cbc64c1f0270a7e755721b153d9e721ab1e9066",
+      "bytes": 12661
+    },
+    {
+      "path": "svg/insights.svg",
+      "kind": "svg",
+      "sha256": "5f6df15454385f5f31e2d963decc4e0a77375915e37037e6d9b1319c92fcb883",
+      "bytes": 7580
+    },
+    {
+      "path": "svg/languages.svg",
+      "kind": "svg",
+      "sha256": "14b0d6ef3cc156d0999cbeff4f4b59264d22029363e95655fe8c328bbb07799a",
+      "bytes": 7497
+    },
+    {
+      "path": "svg/overview.svg",
+      "kind": "svg",
+      "sha256": "ad315525bc43aceb289737d48dec27b90b7b1255b29d093c67bc91d6c95489d0",
+      "bytes": 5830
+    },
+    {
+      "path": "svg/repositories.svg",
+      "kind": "svg",
+      "sha256": "1ce054f923afe673b3f54a48e1624402a7134487e75d521219f6054a767703a5",
+      "bytes": 4858
+    },
+    {
+      "path": "svg/stack.svg",
+      "kind": "svg",
+      "sha256": "537e0bbccc8acf703490d8a1a7e78b095b8ead3bf3f6879d8eeaa661d9110c1c",
+      "bytes": 3440
+    },
+    {
+      "path": "svg/wrapped-2026.svg",
+      "kind": "svg",
+      "sha256": "9ca2ca3563f8b2cda310e69af5be847cd5c5fc10d35fdae90d89acc922fbc02d",
+      "bytes": 7748
+    }
+  ]
+}

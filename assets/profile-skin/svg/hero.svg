@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="216" viewBox="0 0 840 216" role="img" aria-labelledby="nordic-minimal-hero-title nordic-minimal-hero-desc">
+  <title id="nordic-minimal-hero-title">Thilak Puthanikar (@ThilakPuthanikar) — Profile Hero [Nordic Minimal]</title>
+  <desc id="nordic-minimal-hero-desc">Sanitized GitHub profile hero card rendered with Nordic Minimal for data period 2025-12-24 to 2026-12-23.</desc>
+  <defs>
+<clipPath id="nordic-minimal-hero-av-clip">
+      <rect x="752" y="28" width="52" height="52" rx="11"/>
+    </clipPath>
+  
+<style>
+    .nordic-minimal-hero-anim-fade { animation: nordic-minimal-hero-anim-fade-kf 2.40s ease-in-out infinite; }
+    @keyframes nordic-minimal-hero-anim-fade-kf { 0%, 100% { opacity: 0.92; } 50% { opacity: 0.61; } }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="840" height="216" rx="12" fill="#F5F7FA"/>
+  <rect x="12" y="12" width="816" height="192" rx="10" fill="#FFFFFF" stroke="#DCE3EC"/>
+  <text x="44" y="48" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="2" fill="#5B8E7D">NORDIC MINIMAL // @ThilakPuthanikar</text>
+  <g clip-path="url(#nordic-minimal-hero-av-clip)">
+  <rect x="752.0" y="28.0" width="4.6" height="4.6" fill="#2a2a2a"/>
+  <rect x="756.3" y="28.0" width="4.6" height="4.6" fill="#2a2a2a"/>
+  <rect x="760.7" y="28.0" width="4.6" height="4.6" fill="#393939"/>
+  <rect x="765.0" y="28.0" width="4.6" height="4.6" fill="#272727"/>
+  <rect x="769.3" y="28.0" width="4.6" height="4.6" fill="#5b8e7d"/>
+  <rect x="773.7" y="28.0" width="4.6" height="4.6" fill="#2f2f2f"/>
+  <rect x="778.0" y="28.0" width="4.6" height="4.6" fill="#0b0b0b"/>
+  <rect x="782.3" y="28.0" width="4.6" height="4.6" fill="#5b8e7d"/>
+  <rect x="786.7" y="28.0" width="4.6" height="4.6" fill="#0e0e0e"/>
+  <rect x="791.0" y="28.0" width="4.6" height="4.6" fill="#0e0e0e"/>
+  <rect x="795.3" y="28.0" width="4.6" height="4.6" fill="#2e2e2e"/>
+  <rect x="799.7" y="28.0" width="4.6" height="4.6" fill="#262626"/>
+  <rect x="752.0" y="32.3" width="4.6" height="4.6" fill="#727272"/>
+  <rect x="756.3" y="32.3" width="4.6" height="4.6" fill="#171717"/>
+  <rect x="760.7" y="32.3" width="4.6" height="4.6" fill="#3d3d3d"/>
+  <rect x="765.0" y="32.3" width="4.6" height="4.6" fill="#101010"/>
+  <rect x="769.3" y="32.3" width="4.6" height="4.6" fill="#030303"/>
+  <rect x="773.7" y="32.3" width="4.6" height="4.6" fill="#222222"/>
+  <rect x="778.0" y="32.3" width="4.6" height="4.6" fill="#2f2f2f"/>
+  <rect x="782.3" y="32.3" width="4.6" height="4.6" fill="#272727"/>
+  <rect x="786.7" y="32.3" width="4.6" height="4.6" fill="#0d0d0d"/>
+  <rect x="791.0" y="32.3" width="4.6" height="4.6" fill="#0f0f0f"/>
+  <rect x="795.3" y="32.3" width="4.6" height="4.6" fill="#3d3d3d"/>
+  <rect x="799.7" y="32.3" width="4.6" height="4.6" fill="#212121"/>
+  <rect x="752.0" y="36.7" width="4.6" height="4.6" fill="#070707"/>
+  <rect x="756.3" y="36.7" width="4.6" height="4.6" fill="#282828"/>
+  <rect x="760.7" y="36.7" width="4.6" height="4.6" fill="#3e3e3e"/>
+  <rect x="765.0" y="36.7" width="4.6" height="4.6" fill="#0f0f0f"/>
+  <rect x="769.3" y="36.7" width="4.6" height="4.6" fill="#2e2e2e"/>
+  <rect x="773.7" y="36.7" width="4.6" height="4.6" fill="#979797"/>
+  <rect x="778.0" y="36.7" width="4.6" height="4.6" fill="#010101"/>
+  <rect x="782.3" y="36.7" width="4.6" height="4.6" fill="#080808"/>
+  <rect x="786.7" y="36.7" width="4.6" height="4.6" fill="#1f1f1f"/>
+  <rect x="791.0" y="36.7" width="4.6" height="4.6" fill="#060606"/>
+  <rect x="795.3" y="36.7" width="4.6" height="4.6" fill="#5b8e7d"/>
+  <rect x="799.7" y="36.7" width="4.6" height="4.6" fill="#1e1e1e"/>
+  <rect x="752.0" y="41.0" width="4.6" height="4.6" fill="#151515"/>
+  <rect x="756.3" y="41.0" width="4.6" height="4.6" fill="#090909"/>
+  <rect x="760.7" y="41.0" width="4.6" height="4.6" fill="#050505"/>
+  <rect x="765.0" y="41.0" width="4.6" height="4.6" fill="#020202"/>
+  <rect x="769.3" y="41.0" width="4.6" height="4.6" fill="#cccccc"/>
+  <rect x="773.7" y="41.0" width="4.6" height="4.6" fill="#999999"/>
+  <rect x="778.0" y="41.0" width="4.6" height="4.6" fill="#0d0d0d"/>
+  <rect x="782.3" y="41.0" width="4.6" height="4.6" fill="#090909"/>
+  <rect x="786.7" y="41.0" width="4.6" height="4.6" fill="#0c0c0c"/>
+  <rect x="791.0" y="41.0" width="4.6" height="4.6" fill="#010101"/>
+  <rect x="795.3" y="41.0" width="4.6" height="4.6" fill="#0d0d0d"/>
+  <rect x="799.7" y="41.0" width="4.6" height="4.6" fill="#161616"/>
+  <rect x="752.0" y="45.3" width="4.6" height="4.6" fill="#5b8e7d"/>
+  <rect x="756.3" y="45.3" width="4.6" height="4.6" fill="#4d4d4d"/>
+  <rect x="760.7" y="45.3" width="4.6" height="4.6" fill="#080808"/>
+  <rect x="765.0" y="45.3" width="4.6" height="4.6" fill="#070707"/>
+  <rect x="769.3" y="45.3" width="4.6" height="4.6" fill="#050505"/>
+  <rect x="773.7" y="45.3" width="4.6" height="4.6" fill="#9d9d9d"/>
+  <rect x="778.0" y="45.3" width="4.6" height="4.6" fill="#070707"/>
+  <rect x="782.3" y="45.3" width="4.6" height="4.6" fill="#2b2b2b"/>
+  <rect x="786.7" y="45.3" width="4.6" height="4.6" fill="#0c0c0c"/>
+  <rect x="791.0" y="45.3" width="4.6" height="4.6" fill="#131313"/>
+  <rect x="795.3" y="45.3" width="4.6" height="4.6" fill="#1c1c1c"/>
+  <rect x="799.7" y="45.3" width="4.6" height="4.6" fill="#5b8e7d"/>
+  <rect x="752.0" y="49.7" width="4.6" height="4.6" fill="#262626"/>
+  <rect x="756.3" y="49.7" width="4.6" height="4.6" fill="#010101"/>
+  <rect x="760.7" y="49.7" width="4.6" height="4.6" fill="#0d0d0d"/>
+  <rect x="765.0" y="49.7" width="4.6" height="4.6" fill="#030303"/>
+  <rect x="769.3" y="49.7" width="4.6" height="4.6" fill="#333333"/>
+  <rect x="773.7" y="49.7" width="4.6" height="4.6" fill="#2d2d2d"/>
+  <rect x="778.0" y="49.7" width="4.6" height="4.6" fill="#191919"/>
+  <rect x="782.3" y="49.7" width="4.6" height="4.6" fill="#1c1c1c"/>
+  <rect x="786.7" y="49.7" width="4.6" height="4.6" fill="#060606"/>
+  <rect x="791.0" y="49.7" width="4.6" height="4.6" fill="#080808"/>
+  <rect x="795.3" y="49.7" width="4.6" height="4.6" fill="#030303"/>
+  <rect x="799.7" y="49.7" width="4.6" height="4.6" fill="#040404"/>
+  <rect x="752.0" y="54.0" width="4.6" height="4.6" fill="#121212"/>
+  <rect x="756.3" y="54.0" width="4.6" height="4.6" fill="#070707"/>
+  <rect x="760.7" y="54.0" width="4.6" height="4.6" fill="#0c0c0c"/>
+  <rect x="765.0" y="54.0" width="4.6" height="4.6" fill="#0a0a0a"/>
+  <rect x="769.3" y="54.0" width="4.6" height="4.6" fill="#030303"/>
+  <rect x="773.7" y="54.0" width="4.6" height="4.6" fill="#0a0a0a"/>
+  <rect x="778.0" y="54.0" width="4.6" height="4.6" fill="#484848"/>
+  <rect x="782.3" y="54.0" width="4.6" height="4.6" fill="#0f0f0f"/>
+  <rect x="786.7" y="54.0" width="4.6" height="4.6" fill="#2b2b2b"/>
+  <rect x="791.0" y="54.0" width="4.6" height="4.6" fill="#050505"/>
+  <rect x="795.3" y="54.0" width="4.6" height="4.6" fill="#1b1b1b"/>
+  <rect x="799.7" y="54.0" width="4.6" height="4.6" fill="#010101"/>
+  <rect x="752.0" y="58.3" width="4.6" height="4.6" fill="#5b8e7d"/>
+  <rect x="756.3" y="58.3" width="4.6" height="4.6" fill="#9a9a9a"/>
+  <rect x="760.7" y="58.3" width="4.6" height="4.6" fill="#111111"/>
+  <rect x="765.0" y="58.3" width="4.6" height="4.6" fill="#7f7f7f"/>
+  <rect x="769.3" y="58.3" width="4.6" height="4.6" fill="#000000"/>
+  <rect x="773.7" y="58.3" width="4.6" height="4.6" fill="#181818"/>
+  <rect x="778.0" y="58.3" width="4.6" height="4.6" fill="#0e0e0e"/>
+  <rect x="782.3" y="58.3" width="4.6" height="4.6" fill="#0b0b0b"/>
+  <rect x="786.7" y="58.3" width="4.6" height="4.6" fill="#090909"/>
+  <rect x="791.0" y="58.3" width="4.6" height="4.6" fill="#a4a4a4"/>
+  <rect x="795.3" y="58.3" width="4.6" height="4.6" fill="#bdbdbd"/>
+  <rect x="799.7" y="58.3" width="4.6" height="4.6" fill="#5b8e7d"/>
+  <rect x="752.0" y="62.7" width="4.6" height="4.6" fill="#aaaaaa"/>
+  <rect x="756.3" y="62.7" width="4.6" height="4.6" fill="#515151"/>
+  <rect x="760.7" y="62.7" width="4.6" height="4.6" fill="#aaaaaa"/>
+  <rect x="765.0" y="62.7" width="4.6" height="4.6" fill="#7c7c7c"/>
+  <rect x="769.3" y="62.7" width="4.6" height="4.6" fill="#000000"/>
+  <rect x="773.7" y="62.7" width="4.6" height="4.6" fill="#141414"/>
+  <rect x="778.0" y="62.7" width="4.6" height="4.6" fill="#070707"/>
+  <rect x="782.3" y="62.7" width="4.6" height="4.6" fill="#030303"/>
+  <rect x="786.7" y="62.7" width="4.6" height="4.6" fill="#212121"/>
+  <rect x="791.0" y="62.7" width="4.6" height="4.6" fill="#616161"/>
+  <rect x="795.3" y="62.7" width="4.6" height="4.6" fill="#838383"/>
+  <rect x="799.7" y="62.7" width="4.6" height="4.6" fill="#6f6f6f"/>
+  <rect x="752.0" y="67.0" width="4.6" height="4.6" fill="#7f7f7f"/>
+  <rect x="756.3" y="67.0" width="4.6" height="4.6" fill="#646464"/>
+  <rect x="760.7" y="67.0" width="4.6" height="4.6" fill="#242424"/>
+  <rect x="765.0" y="67.0" width="4.6" height="4.6" fill="#323232"/>
+  <rect x="769.3" y="67.0" width="4.6" height="4.6" fill="#010101"/>
+  <rect x="773.7" y="67.0" width="4.6" height="4.6" fill="#050505"/>
+  <rect x="778.0" y="67.0" width="4.6" height="4.6" fill="#030303"/>
+  <rect x="782.3" y="67.0" width="4.6" height="4.6" fill="#151515"/>
+  <rect x="786.7" y="67.0" width="4.6" height="4.6" fill="#8c8c8c"/>
+  <rect x="791.0" y="67.0" width="4.6" height="4.6" fill="#6c6c6c"/>
+  <rect x="795.3" y="67.0" width="4.6" height="4.6" fill="#5b8e7d"/>
+  <rect x="799.7" y="67.0" width="4.6" height="4.6" fill="#202020"/>
+  <rect x="752.0" y="71.3" width="4.6" height="4.6" fill="#9b9b9b"/>
+  <rect x="756.3" y="71.3" width="4.6" height="4.6" fill="#909090"/>
+  <rect x="760.7" y="71.3" width="4.6" height="4.6" fill="#5b8e7d"/>
+  <rect x="765.0" y="71.3" width="4.6" height="4.6" fill="#a5a5a5"/>
+  <rect x="769.3" y="71.3" width="4.6" height="4.6" fill="#5f5f5f"/>
+  <rect x="773.7" y="71.3" width="4.6" height="4.6" fill="#383838"/>
+  <rect x="778.0" y="71.3" width="4.6" height="4.6" fill="#0d0d0d"/>
+  <rect x="782.3" y="71.3" width="4.6" height="4.6" fill="#2f2f2f"/>
+  <rect x="786.7" y="71.3" width="4.6" height="4.6" fill="#c0c0c0"/>
+  <rect x="791.0" y="71.3" width="4.6" height="4.6" fill="#5b8e7d"/>
+  <rect x="795.3" y="71.3" width="4.6" height="4.6" fill="#bbbbbb"/>
+  <rect x="799.7" y="71.3" width="4.6" height="4.6" fill="#afafaf"/>
+  <rect x="752.0" y="75.7" width="4.6" height="4.6" fill="#b6b6b6"/>
+  <rect x="756.3" y="75.7" width="4.6" height="4.6" fill="#b4b4b4"/>
+  <rect x="760.7" y="75.7" width="4.6" height="4.6" fill="#b7b7b7"/>
+  <rect x="765.0" y="75.7" width="4.6" height="4.6" fill="#b5b5b5"/>
+  <rect x="769.3" y="75.7" width="4.6" height="4.6" fill="#5b8e7d"/>
+  <rect x="773.7" y="75.7" width="4.6" height="4.6" fill="#222222"/>
+  <rect x="778.0" y="75.7" width="4.6" height="4.6" fill="#0f0f0f"/>
+  <rect x="782.3" y="75.7" width="4.6" height="4.6" fill="#5b8e7d"/>
+  <rect x="786.7" y="75.7" width="4.6" height="4.6" fill="#bababa"/>
+  <rect x="791.0" y="75.7" width="4.6" height="4.6" fill="#b2b2b2"/>
+  <rect x="795.3" y="75.7" width="4.6" height="4.6" fill="#a6a6a6"/>
+  <rect x="799.7" y="75.7" width="4.6" height="4.6" fill="#a7a7a7"/>
+  </g>
+  <rect x="752" y="28" width="52" height="52" rx="11" fill="none" stroke="#5B8E7D" stroke-width="1.5"/>
+  <text x="44" y="90" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="700" fill="#202A35">Thilak Puthanikar</text>
+  <text x="44" y="118" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#34495E">Software &amp; Web Systems Builder</text>
+  <text x="44" y="146" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#6E7B8B">Building interactive web applications, developer tools, and automated workflows in JavaScript,</text>
+  <text x="44" y="164" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#6E7B8B">TypeScript, CSS, and HTML.</text>
+  <text x="44" y="192" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#6E7B8B">Since 2024  ·  4 Public Repos  ·  Top: TypeScript</text>
+
+<rect class="nordic-minimal-hero-anim-fade" x="20" y="6" width="800" height="2.5" rx="1.25" fill="#5B8E7D"/>
+  <circle class="nordic-minimal-hero-anim-fade" cx="822" cy="16" r="4" fill="#34495E"/>
+</svg>
