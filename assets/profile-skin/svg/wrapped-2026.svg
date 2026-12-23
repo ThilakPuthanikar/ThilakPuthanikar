@@ -13,7 +13,7 @@
   <text x="816" y="30" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#64748B">NORDIC MINIMAL</text>
   <rect x="24" y="44" width="792" height="86" rx="6" fill="url(#nordic-minimal-wrapped-2026-wrapped-banner)" stroke="#34495E"/>
   <text x="42" y="72" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#64748B">ROLLING + CALENDAR DATA FOR 2026</text>
-  <text x="42" y="108" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="700" fill="#202A35">218</text>
+  <text x="42" y="108" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="700" fill="#202A35">219</text>
   <text x="150" y="106" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#6E7B8B">Annual Contributions · Active days: 63 · Streak: 8d</text>
   <circle cx="792" cy="87" r="14" fill="#5B8E7D" fill-opacity="0.9"/>
   <text x="792" y="91" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#F5F7FA">26</text>
@@ -22,21 +22,21 @@
   <text x="40" y="190" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#6E7B8B">Most Active Month</text>
   <text x="399" y="190" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#5B8E7D">2026-11 (60)</text>
   <text x="40" y="216" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#6E7B8B">Top Language</text>
-  <text x="399" y="216" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#34495E">TypeScript (53.3%)</text>
+  <text x="399" y="216" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#34495E">TypeScript (53.8%)</text>
   <line x1="40" y1="234" x2="399" y2="234" stroke="#DCE3EC"/>
   <text x="40" y="249" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#6E7B8B">LANGUAGE DISTRIBUTION SHIFTS</text>
   <text x="40" y="266" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#202A35">TypeScript</text>
-  <text x="399" y="266" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#5B8E7D">50.5% (+3.5%)</text>
+  <text x="399" y="266" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#5B8E7D">53.3% (+6.3%)</text>
   <text x="40" y="288" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#202A35">HTML</text>
-  <text x="399" y="288" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#C58F36">22.4% (-1.6%)</text>
+  <text x="399" y="288" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#C58F36">21.1% (-2.9%)</text>
   <text x="40" y="310" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#202A35">Python</text>
-  <text x="399" y="310" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#C58F36">11.8% (-0.8%)</text>
+  <text x="399" y="310" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#C58F36">11.1% (-1.5%)</text>
   <rect x="425" y="142" width="391" height="186" rx="6" fill="#FFFFFF" stroke="#DCE3EC"/>
   <text x="441" y="164" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#64748B">REPOSITORIES &amp; TREND</text>
   <text x="441" y="190" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#6E7B8B">Most Starred Public</text>
   <text x="800" y="190" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#5B8E7D">Bangalore-Explorer (★ 0)</text>
   <text x="441" y="216" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#6E7B8B">YoY Activity Trend</text>
-  <text x="800" y="216" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#5B8E7D">+204 vs 2025 (+1457.1%)</text>
+  <text x="800" y="216" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#5B8E7D">+205 vs 2025 (+1464.3%)</text>
   <line x1="441" y1="234" x2="800" y2="234" stroke="#DCE3EC"/>
   <text x="441" y="249" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#6E7B8B">PUBLIC LAUNCHES IN 2026 (2)</text>
   <text x="441" y="266" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#202A35">ThilakPuthanikar</text>
@@ -44,7 +44,7 @@
   <text x="441" y="288" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#202A35">surprise</text>
   <text x="800" y="288" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#5B8E7D">2026-12-01</text>
   <rect x="24" y="340" width="792" height="44" rx="6" fill="#F1F5F9" stroke="#DCE3EC"/>
-  <text x="40" y="366" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#202A35">COMMITS: 30  ·  PRS: 5  ·  ISSUES: 0  ·  REVIEWS: 0</text>
+  <text x="40" y="366" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#202A35">COMMITS: 31  ·  PRS: 5  ·  ISSUES: 0  ·  REVIEWS: 0</text>
   <text x="800" y="366" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#5B8E7D">4 PUB · 9 PRIV (AGGREGATE)</text>
   <text x="24" y="410" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#6E7B8B">Private repository identities excluded · Sanitized aggregate snapshot</text>
   <text x="816" y="410" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#5B8E7D">GENERATED 2026-12-23</text>
