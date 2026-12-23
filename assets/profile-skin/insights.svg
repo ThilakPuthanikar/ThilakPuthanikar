@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="326" viewBox="0 0 840 326" role="img" aria-labelledby="nm-insights-title nm-insights-desc">
   <title id="nm-insights-title">Thilak Puthanikar (@ThilakPuthanikar) — Development Insights [Nordic Minimal]</title>
-  <desc id="nm-insights-desc">Sanitized GitHub development insights card rendered with Nordic Minimal for data period 2025-12-23 to 2026-12-22.</desc>
+  <desc id="nm-insights-desc">Sanitized GitHub development insights card rendered with Nordic Minimal for data period 2025-12-24 to 2026-12-23.</desc>
   <defs>
     <linearGradient id="nm-insights-area-grad" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#5B8E7D" stop-opacity="0.38"/>
@@ -14,8 +14,8 @@
   <line x1="44" y1="60" x2="796" y2="60" stroke="#DCE3EC"/>
   <g>
     <line x1="44" y1="230" x2="514" y2="230" stroke="#DCE3EC" stroke-width="1"/>
-    <path d="M 44.0 230.0 L 86.7 230.0 L 129.5 230.0 L 172.2 230.0 L 214.9 230.0 L 257.6 230.0 L 300.4 134.0 L 343.1 136.2 L 385.8 216.6 L 428.5 189.8 L 471.3 96.0 L 514.0 138.4 L 514.0 230 L 44.0 230 Z" fill="url(#nm-insights-area-grad)"/>
-    <path d="M 44.0 230.0 L 86.7 230.0 L 129.5 230.0 L 172.2 230.0 L 214.9 230.0 L 257.6 230.0 L 300.4 134.0 L 343.1 136.2 L 385.8 216.6 L 428.5 189.8 L 471.3 96.0 L 514.0 138.4" fill="none" stroke="#5B8E7D" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 44.0 230.0 L 86.7 230.0 L 129.5 230.0 L 172.2 230.0 L 214.9 230.0 L 257.6 230.0 L 300.4 134.0 L 343.1 136.2 L 385.8 216.6 L 428.5 189.8 L 471.3 96.0 L 514.0 136.2 L 514.0 230 L 44.0 230 Z" fill="url(#nm-insights-area-grad)"/>
+    <path d="M 44.0 230.0 L 86.7 230.0 L 129.5 230.0 L 172.2 230.0 L 214.9 230.0 L 257.6 230.0 L 300.4 134.0 L 343.1 136.2 L 385.8 216.6 L 428.5 189.8 L 471.3 96.0 L 514.0 136.2" fill="none" stroke="#5B8E7D" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
     <circle cx="44.0" cy="230.0" r="3.2" fill="#5B8E7D"/>
     <text x="44.0" y="246" text-anchor="start" font-family="&apos;Segoe UI&apos;, -apple-system, BlinkMacSystemFont, &apos;Helvetica Neue&apos;, Arial, sans-serif" font-size="10" fill="#6E7B8B">Jan</text>
     <circle cx="86.7" cy="230.0" r="3.2" fill="#5B8E7D"/>
@@ -34,7 +34,7 @@
     <circle cx="471.3" cy="96.0" r="3.2" fill="#5B8E7D"/>
     <text x="471.3" y="96.0" text-anchor="middle" font-family="&apos;Segoe UI&apos;, -apple-system, BlinkMacSystemFont, &apos;Helvetica Neue&apos;, Arial, sans-serif" font-size="10" font-weight="600" fill="#5B8E7D">60</text>
     <text x="471.3" y="246" text-anchor="middle" font-family="&apos;Segoe UI&apos;, -apple-system, BlinkMacSystemFont, &apos;Helvetica Neue&apos;, Arial, sans-serif" font-size="10" fill="#6E7B8B">Nov</text>
-    <circle cx="514.0" cy="138.4" r="3.2" fill="#5B8E7D"/>
+    <circle cx="514.0" cy="136.2" r="3.2" fill="#5B8E7D"/>
     <text x="514.0" y="246" text-anchor="end" font-family="&apos;Segoe UI&apos;, -apple-system, BlinkMacSystemFont, &apos;Helvetica Neue&apos;, Arial, sans-serif" font-size="10" fill="#6E7B8B">Dec</text>
   </g>
   <line x1="534" y1="84" x2="534" y2="262" stroke="#DCE3EC"/>
@@ -43,7 +43,7 @@
   <text x="796" y="116" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#5B8E7D">Highest 365d monthly ou…</text>
   <text x="554" y="142" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" letter-spacing="1" fill="#6E7B8B">PEAK WEEKDAY</text>
   <text x="554" y="162" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#202A35">Wednesday</text>
-  <text x="796" y="162" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#5B8E7D">40 contributions</text>
+  <text x="796" y="162" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#5B8E7D">41 contributions</text>
   <text x="554" y="188" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" letter-spacing="1" fill="#6E7B8B">MOM ACTIVITY</text>
   <text x="554" y="208" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#202A35">+233.3%</text>
   <text x="796" y="208" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#5B8E7D">Trend: up</text>
@@ -52,5 +52,5 @@
   <text x="796" y="254" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#5B8E7D">+0 stars · +0 repos</text>
   <line x1="44" y1="280" x2="796" y2="280" stroke="#DCE3EC"/>
   <text x="44" y="299" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#6E7B8B">profile-skin // verified GitHub profile s…</text>
-  <text x="796" y="299" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#6E7B8B">2026-12-23 04:45</text>
+  <text x="796" y="299" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#6E7B8B">2026-12-23 11:42</text>
 </svg>
