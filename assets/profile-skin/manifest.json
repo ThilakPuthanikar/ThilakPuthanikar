@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T23:10:33.758Z",
+  "generatedAt": "2026-12-24T06:18:57.217Z",
   "templateId": "nordic-minimal",
   "themeId": "arctic",
   "assetLayout": "typed",
@@ -15,79 +15,79 @@
     {
       "path": "gif/companion-studio.gif",
       "kind": "gif",
-      "sha256": "bde7f4820f8333ccc4d0fab078aad87af3cdc9befe04fc92b0c2984d571eb2c8",
-      "bytes": 318328
+      "sha256": "b96c78410d91c0d9c0544b565de11176c2583c0299d633277a8ae395c0e6193b",
+      "bytes": 322726
     },
     {
       "path": "gif/creative-project-map.gif",
       "kind": "gif",
-      "sha256": "f40565f143f44e0a7d4f3e392ab149f194126171176e5252365fb613b9ade07b",
-      "bytes": 214522
+      "sha256": "9d74811c21bb416e989978771b7f6d87b4bef44fa26c509cbd5f7d56224265f4",
+      "bytes": 214579
     },
     {
       "path": "svg/contributions.svg",
       "kind": "svg",
-      "sha256": "ddf729e9bf6be8da210c7676c1524ae1e16fca3e327af6f47d2eac42715140f6",
-      "bytes": 32401
+      "sha256": "c2ce5197817f2fb28f5cf5f8afa3f1e33d5e3421eed012c4dce88d66322a3481",
+      "bytes": 32402
     },
     {
       "path": "svg/evolution.svg",
       "kind": "svg",
-      "sha256": "d8ad02406558b3dff93e5f2273a0ab563ba91b02a686e13e8395cee70d66d542",
-      "bytes": 10286
+      "sha256": "bfcffe6b140ae6395858da25ac2e1cc35ed2f8f18baeaf7355d18b18fcd3c4d6",
+      "bytes": 10367
     },
     {
       "path": "svg/featured-projects.svg",
       "kind": "svg",
-      "sha256": "46d0dd602c3e9d4c54b5b756d636a0443bc2379e077a054055f31bc28ce5a71b",
+      "sha256": "6c6bb93dbdce082d74d272740f8bc02389ca0429d7d4127ad1daacb6b949c120",
       "bytes": 4367
     },
     {
       "path": "svg/footer.svg",
       "kind": "svg",
-      "sha256": "c4c036fff7b12002c08f8cb8e567f4592b1cf53653d864ce7c0013c118590609",
+      "sha256": "b331f08bafa33ea4be686a0e557946876ceacd5e1b94407b119b2e6470bcba4b",
       "bytes": 7022
     },
     {
       "path": "svg/hero.svg",
       "kind": "svg",
-      "sha256": "c9873f07adf645031afc54ea5cbc64c1f0270a7e755721b153d9e721ab1e9066",
+      "sha256": "7a45911272bef53c118566383ed54e5afb11687d843abd8fc8cf5b113140f2fd",
       "bytes": 12661
     },
     {
       "path": "svg/insights.svg",
       "kind": "svg",
-      "sha256": "09f97f9cfc8df17a5323c938735b69fc9a9de0eb611bf01bbe5ac16b37ed2c7f",
+      "sha256": "7f867c5c08ca0cde3c1222169014767a080dc980eb416cdbd74643ba54f4ba37",
       "bytes": 7580
     },
     {
       "path": "svg/languages.svg",
       "kind": "svg",
-      "sha256": "861a155c01a676de1324895b6927aff0cb1366ce208ece00d8076b81f9b95536",
+      "sha256": "8bfbbc9c03ef0e801b9a612bbea324d041aca3df184a27bfea64d6838d971a2a",
       "bytes": 7497
     },
     {
       "path": "svg/overview.svg",
       "kind": "svg",
-      "sha256": "361608f8c627049bc5136533161a51821f107d5a8926cbe370887c31da660647",
+      "sha256": "66e0fac517d98a272b520a9fee4cdde55700d22bd5e73e06299d5f00e3ebc4d5",
       "bytes": 5830
     },
     {
       "path": "svg/repositories.svg",
       "kind": "svg",
-      "sha256": "d2f78fa17441b812dea52afe4a1cc2c8b4f276c7b23bbdb81c458db78c37e4e5",
+      "sha256": "a809d95a38a737dfdbfa42f1b9285098c7417563f19afb5ab792708d514d1742",
       "bytes": 4858
     },
     {
       "path": "svg/stack.svg",
       "kind": "svg",
-      "sha256": "537e0bbccc8acf703490d8a1a7e78b095b8ead3bf3f6879d8eeaa661d9110c1c",
+      "sha256": "dbca5db084f136541f88277afb8c9eaa49458d4a10c0dd8d881462a7c9614af4",
       "bytes": 3440
     },
     {
       "path": "svg/wrapped-2026.svg",
       "kind": "svg",
-      "sha256": "8490244b30a207f54a9b3c956da8d670f6d68219b0f4b4c8d8551aa66e027f67",
+      "sha256": "a406f95a29168bc42020fab678219acb5d058b6ff0e28bfe0494be2fb88a0627",
       "bytes": 7748
     }
   ]
