@@ -65,7 +65,7 @@
   <text x="38" y="270" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#64748B">VERIFIED MILESTONES (3)</text>
   <rect x="38" y="280" width="248" height="52" rx="6" fill="#F1F5F9" stroke="#DCE3EC"/>
   <text x="48" y="298" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#5B8E7D">Peak Year: 2026</text>
-  <text x="48" y="316" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#6E7B8B">224 recorded contributions</text>
+  <text x="48" y="316" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#6E7B8B">226 recorded contributions</text>
   <rect x="296" y="280" width="248" height="52" rx="6" fill="#F1F5F9" stroke="#DCE3EC"/>
   <text x="306" y="298" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#5B8E7D">10d Longest Streak</text>
   <text x="306" y="316" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#6E7B8B">Rolling window active days: 66</text>
