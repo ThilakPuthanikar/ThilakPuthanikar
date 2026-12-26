@@ -15,8 +15,8 @@
   <text x="402" y="88" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#64748B">0 pub</text>
   <rect x="424" y="46" width="190" height="54" rx="6" fill="#FFFFFF" stroke="#DCE3EC"/>
   <text x="436" y="64" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#6E7B8B">365D ACTIVITY</text>
-  <text x="436" y="88" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#202A35">224</text>
-  <text x="602" y="88" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#5B8E7D">+39</text>
+  <text x="436" y="88" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#202A35">226</text>
+  <text x="602" y="88" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#5B8E7D">+41</text>
   <rect x="624" y="46" width="190" height="54" rx="6" fill="#FFFFFF" stroke="#DCE3EC"/>
   <text x="636" y="64" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#6E7B8B">HISTORY SPAN</text>
   <text x="636" y="88" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#202A35">10 snap(s)</text>
@@ -26,16 +26,16 @@
   <line x1="60" y1="216" x2="428" y2="216" stroke="#E8EEF5"/>
   <line x1="60" y1="146" x2="428" y2="146" stroke="#E8EEF5" stroke-dasharray="3 3"/>
   <polyline fill="none" stroke="#34495E" stroke-width="2" stroke-dasharray="4 3" points="60.0,216.0 100.9,216.0 141.8,216.0 182.7,216.0 223.6,216.0 264.4,216.0 305.3,216.0 346.2,216.0 387.1,216.0 428.0,216.0"/>
-  <polyline fill="none" stroke="#5B8E7D" stroke-width="2.4" points="60.0,216.0 100.9,208.1 141.8,203.4 182.7,201.8 223.6,181.3 264.4,176.5 305.3,162.3 346.2,159.1 387.1,156.0 428.0,154.4"/>
+  <polyline fill="none" stroke="#5B8E7D" stroke-width="2.4" points="60.0,216.0 100.9,208.5 141.8,204.0 182.7,202.5 223.6,182.9 264.4,178.4 305.3,164.9 346.2,161.9 387.1,158.9 428.0,154.4"/>
   <circle cx="60.0" cy="216.0" r="2.6" fill="#5B8E7D"/>
-  <circle cx="100.9" cy="208.1" r="2.6" fill="#5B8E7D"/>
-  <circle cx="141.8" cy="203.4" r="2.6" fill="#5B8E7D"/>
-  <circle cx="182.7" cy="201.8" r="2.6" fill="#5B8E7D"/>
-  <circle cx="223.6" cy="181.3" r="2.6" fill="#5B8E7D"/>
-  <circle cx="264.4" cy="176.5" r="2.6" fill="#5B8E7D"/>
-  <circle cx="305.3" cy="162.3" r="2.6" fill="#5B8E7D"/>
-  <circle cx="346.2" cy="159.1" r="2.6" fill="#5B8E7D"/>
-  <circle cx="387.1" cy="156.0" r="2.6" fill="#5B8E7D"/>
+  <circle cx="100.9" cy="208.5" r="2.6" fill="#5B8E7D"/>
+  <circle cx="141.8" cy="204.0" r="2.6" fill="#5B8E7D"/>
+  <circle cx="182.7" cy="202.5" r="2.6" fill="#5B8E7D"/>
+  <circle cx="223.6" cy="182.9" r="2.6" fill="#5B8E7D"/>
+  <circle cx="264.4" cy="178.4" r="2.6" fill="#5B8E7D"/>
+  <circle cx="305.3" cy="164.9" r="2.6" fill="#5B8E7D"/>
+  <circle cx="346.2" cy="161.9" r="2.6" fill="#5B8E7D"/>
+  <circle cx="387.1" cy="158.9" r="2.6" fill="#5B8E7D"/>
   <circle cx="428.0" cy="154.4" r="4" fill="#5B8E7D"/>
   <text x="60" y="230" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#6E7B8B">2026-12-17</text>
   <text x="428" y="230" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#6E7B8B">2026-12-26 · Contribs (solid) / Repos (dash)</text>
@@ -43,20 +43,20 @@
   <text x="470" y="129" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#64748B">LANGUAGE SHIFTS // 2026-12-17 -&gt; 2026-12-26</text>
   <text x="470" y="157" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#202A35">TypeScript</text>
   <rect x="560" y="149" width="170" height="8" rx="4" fill="#F1F5F9"/>
-  <rect x="560" y="149" width="91" height="8" rx="4" fill="#34495E"/>
-  <text x="802" y="157" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#5B8E7D">53.8% (+6.8%)</text>
+  <rect x="560" y="149" width="93" height="8" rx="4" fill="#34495E"/>
+  <text x="802" y="157" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#5B8E7D">54.8% (+7.8%)</text>
   <text x="470" y="181" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#202A35">HTML</text>
   <rect x="560" y="173" width="170" height="8" rx="4" fill="#F1F5F9"/>
-  <rect x="560" y="173" width="36" height="8" rx="4" fill="#34495E"/>
-  <text x="802" y="181" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#C58F36">20.9% (-3.1%)</text>
+  <rect x="560" y="173" width="35" height="8" rx="4" fill="#34495E"/>
+  <text x="802" y="181" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#C58F36">20.4% (-3.6%)</text>
   <text x="470" y="205" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#202A35">Python</text>
   <rect x="560" y="197" width="170" height="8" rx="4" fill="#F1F5F9"/>
-  <rect x="560" y="197" width="19" height="8" rx="4" fill="#34495E"/>
-  <text x="802" y="205" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#C58F36">11.0% (-1.6%)</text>
+  <rect x="560" y="197" width="18" height="8" rx="4" fill="#34495E"/>
+  <text x="802" y="205" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#C58F36">10.7% (-1.9%)</text>
   <text x="470" y="229" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#202A35">JavaScript</text>
   <rect x="560" y="221" width="170" height="8" rx="4" fill="#F1F5F9"/>
   <rect x="560" y="221" width="14" height="8" rx="4" fill="#34495E"/>
-  <text x="802" y="229" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#C58F36">8.2% (-1.2%)</text>
+  <text x="802" y="229" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#C58F36">8.0% (-1.4%)</text>
   <text x="470" y="253" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#202A35">CSS</text>
   <rect x="560" y="245" width="170" height="8" rx="4" fill="#F1F5F9"/>
   <rect x="560" y="245" width="5" height="8" rx="4" fill="#34495E"/>
@@ -65,12 +65,12 @@
   <text x="38" y="270" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#64748B">VERIFIED MILESTONES (3)</text>
   <rect x="38" y="280" width="248" height="52" rx="6" fill="#F1F5F9" stroke="#DCE3EC"/>
   <text x="48" y="298" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#5B8E7D">Peak Year: 2026</text>
-  <text x="48" y="316" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#6E7B8B">226 recorded contributions</text>
+  <text x="48" y="316" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#6E7B8B">227 recorded contributions</text>
   <rect x="296" y="280" width="248" height="52" rx="6" fill="#F1F5F9" stroke="#DCE3EC"/>
   <text x="306" y="298" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#5B8E7D">10d Longest Streak</text>
   <text x="306" y="316" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#6E7B8B">Rolling window active days: 66</text>
   <rect x="554" y="280" width="248" height="52" rx="6" fill="#F1F5F9" stroke="#DCE3EC"/>
-  <text x="564" y="298" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#5B8E7D">Snapshot Trajectory (+39)</text>
+  <text x="564" y="298" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#5B8E7D">Snapshot Trajectory (+41)</text>
   <text x="564" y="316" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#6E7B8B">2026-12-17 -&gt; 2026-12-26 rolling …</text>
   <text x="24" y="358" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#6E7B8B">Factual snapshots from data/history.json · Private repo names never exposed</text>
   <text x="816" y="358" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#64748B">2026-12-17 .. 2026-12-26</text>
