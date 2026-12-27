@@ -1,121 +1,109 @@
 <!-- PROFILE-GENERATOR:START -->
 
-<p align="center">
-  <img src="./assets/profile-skin/avatars/avatar-monochrome.png" alt="Thilak Puthanikar Avatar" width="112" />
-</p>
+<img src="./assets/profile-skin/avatars/avatar-ascii.png" alt="Thilak Puthanikar Avatar" width="112" />
 
-<p align="center">
-  <img src="./assets/profile-skin/svg/hero.svg" alt="Thilak Puthanikar Profile Hero" width="100%" />
-</p>
+<img src="./assets/profile-skin/gif/hero.gif" alt="Thilak Puthanikar Profile Hero" width="100%" />
 
-<br />
+<!-- ──────────────────────────────────────────────────────────────────── -->
 
-<h3 align="center">Overview Note</h3>
+## $ cat intro.txt
 
+```text
 Focused on clean JavaScript and TypeScript engineering, deterministic SVG visualization, and reliable developer tooling.
+```
 
-<br />
+<!-- ──────────────────────────────────────────────────────────────────── -->
 
-<h3 align="center">About</h3>
+## $ cat about.md
 
-<p align="center">Building practical web applications, interactive browser experiences, and self-owned automation systems on GitHub.</p>
+```markdown
+# About @ThilakPuthanikar
+Building practical web applications, interactive browser experiences, and self-owned automation systems on GitHub.
+```
 
-<br />
+<!-- ──────────────────────────────────────────────────────────────────── -->
 
-<h3 align="center">Selected Work</h3>
-
-<p align="center">
-  <img src="./assets/profile-skin/svg/featured-projects.svg" alt="Thilak Puthanikar Featured Projects" width="100%" />
-</p>
-
-- [**surprise**](https://github.com/ThilakPuthanikar/surprise) — `JavaScript` · ★ 0
-
-- [**Bangalore-Explorer**](https://github.com/ThilakPuthanikar/Bangalore-Explorer) — `JavaScript` · ★ 0 · [Live Demo](https://thilakputhanikar.github.io/Bangalore-Explorer/)
-
-<br />
-
-<p align="center">
-  <img src="./assets/profile-skin/svg/overview.svg" alt="Thilak Puthanikar — Overview Statistics" width="100%" />
-</p>
-
-<br />
-
-<p align="center">
-  <img src="./assets/profile-skin/svg/languages.svg" alt="Thilak Puthanikar — Programming Languages" width="100%" />
-</p>
-
-<br />
-
-<p align="center">
-  <img src="./assets/profile-skin/svg/contributions.svg" alt="Thilak Puthanikar — Contribution Activity" width="100%" />
-</p>
-
-<br />
-
-<h3 align="center">Developer Companion Studio</h3>
-
-<p align="center">
-  <img src="./assets/profile-skin/gif/companion-studio.gif" alt="Thilak Puthanikar Developer Companion Studio" width="100%" />
-</p>
-
-<br />
-
-<p align="center">
-  <img src="./assets/profile-skin/svg/stack.svg" alt="Thilak Puthanikar — Tools &amp; Craft" width="100%" />
-</p>
-
-<br />
-
-<h3 align="center">Guiding Principles</h3>
+## $ cat principles.conf
 
 - Prefer clean architecture, strict types, and explicit validation over fragile shortcuts.
 - Keep private repository internals strictly isolated from public outputs.
 - Automate repeatable workflows with reproducible configuration and verifiable outputs.
 
-<br />
+<!-- ──────────────────────────────────────────────────────────────────── -->
 
-<p align="center">
-  <img src="./assets/profile-skin/svg/repositories.svg" alt="Thilak Puthanikar — Repository Statistics" width="100%" />
-</p>
+## Overview Statistics
 
-<br />
+<img src="./assets/profile-skin/gif/overview.gif" alt="Thilak Puthanikar — Overview Statistics" width="100%" />
 
-<p align="center">
-  <img src="./assets/profile-skin/svg/insights.svg" alt="Thilak Puthanikar — Engineering Insights" width="100%" />
-</p>
+<!-- ──────────────────────────────────────────────────────────────────── -->
 
-<br />
+## Programming Languages
 
-<h3 align="center">GitHub Wrapped</h3>
+<img src="./assets/profile-skin/gif/languages.gif" alt="Thilak Puthanikar — Programming Languages" width="100%" />
 
-<p align="center">
-  <img src="./assets/profile-skin/svg/wrapped-2026.svg" alt="Thilak Puthanikar GitHub Wrapped" width="100%" />
-</p>
+<!-- ──────────────────────────────────────────────────────────────────── -->
 
-<br />
+## $ env --stack
 
-<h3 align="center">Developer Evolution</h3>
+<img src="./assets/profile-skin/svg/stack.svg" alt="Thilak Puthanikar — $ env --stack" width="100%" />
 
-<p align="center">
-  <img src="./assets/profile-skin/svg/evolution.svg" alt="Thilak Puthanikar Developer Evolution" width="100%" />
-</p>
+<!-- ──────────────────────────────────────────────────────────────────── -->
 
-<br />
+## $ ls -la ./featured-repos
 
-<h3 align="center">Creative Activity Visualization</h3>
+<img src="./assets/profile-skin/gif/featured-projects.gif" alt="Thilak Puthanikar Featured Projects" width="100%" />
 
-<p align="center">
-  <img src="./assets/profile-skin/gif/creative-project-map.gif" alt="Thilak Puthanikar Creative Activity Scene" width="100%" />
-</p>
+- `[JavaScript]` [**surprise**](https://github.com/ThilakPuthanikar/surprise) (★ 0 · ⑂ 0)
+- `[JavaScript]` [**Bangalore-Explorer**](https://github.com/ThilakPuthanikar/Bangalore-Explorer) (★ 0 · ⑂ 0) · [Live](https://thilakputhanikar.github.io/Bangalore-Explorer/)
 
-<br />
+<!-- ──────────────────────────────────────────────────────────────────── -->
 
-<p align="center">
-  <img src="./assets/profile-skin/svg/footer.svg" alt="Thilak Puthanikar Footer" width="100%" />
-</p>
+## Contribution Activity
+
+<img src="./assets/profile-skin/gif/contributions.gif" alt="Thilak Puthanikar — Contribution Activity" width="100%" />
+
+<!-- ──────────────────────────────────────────────────────────────────── -->
+
+## Developer Companion Studio
+
+<img src="./assets/profile-skin/gif/companion-studio.gif" alt="Thilak Puthanikar Developer Companion Studio" width="100%" />
+
+<!-- ──────────────────────────────────────────────────────────────────── -->
+
+## Repository Statistics
+
+<img src="./assets/profile-skin/gif/repositories.gif" alt="Thilak Puthanikar — Repository Statistics" width="100%" />
+
+<!-- ──────────────────────────────────────────────────────────────────── -->
+
+## Engineering Insights
+
+<img src="./assets/profile-skin/gif/insights.gif" alt="Thilak Puthanikar — Engineering Insights" width="100%" />
+
+<!-- ──────────────────────────────────────────────────────────────────── -->
+
+## GitHub Wrapped
+
+<img src="./assets/profile-skin/svg/wrapped-2026.svg" alt="Thilak Puthanikar GitHub Wrapped" width="100%" />
+
+<!-- ──────────────────────────────────────────────────────────────────── -->
+
+## Developer Evolution
+
+<img src="./assets/profile-skin/svg/evolution.svg" alt="Thilak Puthanikar Developer Evolution" width="100%" />
+
+<!-- ──────────────────────────────────────────────────────────────────── -->
+
+## Creative Activity Visualization
+
+<img src="./assets/profile-skin/gif/creative-project-map.gif" alt="Thilak Puthanikar Creative Activity Scene" width="100%" />
+
+<!-- ──────────────────────────────────────────────────────────────────── -->
+
+<img src="./assets/profile-skin/gif/footer.gif" alt="Thilak Puthanikar Footer" width="100%" />
 
 <p align="center"><a href="https://github.com/ThilakPuthanikar"><strong>GitHub</strong></a> &nbsp;·&nbsp; <a href="https://thilak.is-a.dev"><strong>Portfolio</strong></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/thilak-puthanikar-7a1148387"><strong>LinkedIn</strong></a> &nbsp;·&nbsp; <a href="https://www.instagram.com/thilak_vp_69"><strong>Instagram</strong></a> &nbsp;·&nbsp; <a href="https://thilakputhanikar.github.io/Bangalore-Explorer/"><strong>Bangalore Explorer</strong></a></p>
 
-<p align="center"><sub>Generated automatically from verified GitHub profile data via profile-skin. · <em>profile-skin // verified GitHub profile stats</em> · 2026-12-27</sub></p>
+<sub><code>[exit 0]</code> · Template: <code>systems-terminal</code> · Generated 2026-12-27</sub>
 
 <!-- PROFILE-GENERATOR:END -->

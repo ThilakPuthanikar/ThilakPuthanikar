@@ -1,43 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="326" viewBox="0 0 840 326" role="img" aria-labelledby="nm-overview-title nm-overview-desc">
-  <title id="nm-overview-title">Thilak Puthanikar (@ThilakPuthanikar) — Overview [Nordic Minimal]</title>
-  <desc id="nm-overview-desc">Sanitized GitHub overview card rendered with Nordic Minimal for data period 2025-12-28 to 2026-12-27.</desc>
-  <defs>
-<style>
-    .nordic-minimal-overview-anim-fade { animation: nordic-minimal-overview-anim-fade-kf 2.40s ease-in-out infinite; }
-    @keyframes nordic-minimal-overview-anim-fade-kf { 0%, 100% { opacity: 0.92; } 50% { opacity: 0.61; } }
-    </style>
-  </defs>
-  <rect x="0" y="0" width="840" height="326" rx="12" fill="#F5F7FA"/>
-  <rect x="14" y="14" width="812" height="298" rx="10" fill="#FFFFFF" stroke="#DCE3EC" stroke-width="1"/>
-  <text x="44" y="48" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="2" fill="#5B8E7D">NORDIC EDITORIAL // OVERVIEW</text>
-  <text x="796" y="48" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#6E7B8B">@ThilakPuthanikar</text>
-  <line x1="44" y1="60" x2="796" y2="60" stroke="#DCE3EC"/>
-  <text x="44" y="106" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="600" fill="#202A35">Thilak Puthanikar</text>
-  <text x="44" y="130" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#6E7B8B">Software &amp; Web Systems Builder</text>
-  <line x1="44" y1="154" x2="296" y2="154" stroke="#DCE3EC"/>
-  <text x="44" y="182" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#6E7B8B">Issues (Open/Closed)</text>
-  <text x="296" y="182" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#34495E">0 / 0</text>
-  <text x="44" y="212" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#6E7B8B">PRs (Opened/Merged)</text>
-  <text x="296" y="212" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#34495E">0 / 0</text>
-  <text x="44" y="242" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#6E7B8B">Reviews Submitted</text>
-  <text x="296" y="242" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#34495E">0</text>
-  <line x1="336" y1="80" x2="336" y2="262" stroke="#DCE3EC"/>
-  <text x="374" y="104" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" letter-spacing="1.2" fill="#6E7B8B">REPOSITORIES</text>
-  <text x="374" y="138" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="600" fill="#202A35">13</text>
-  <text x="374" y="158" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#6E7B8B">4 public · 9 private</text>
-  <text x="592" y="104" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" letter-spacing="1.2" fill="#6E7B8B">365D CONTRIBUTIONS</text>
-  <text x="592" y="138" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="600" fill="#5B8E7D">229</text>
-  <text x="592" y="158" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#6E7B8B">244 lifetime</text>
-  <text x="374" y="198" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" letter-spacing="1.2" fill="#6E7B8B">STARS RECEIVED</text>
-  <text x="374" y="232" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="600" fill="#202A35">0</text>
-  <text x="374" y="252" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#6E7B8B">0 forks received</text>
-  <text x="592" y="198" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" letter-spacing="1.2" fill="#6E7B8B">ACTIVE DAYS</text>
-  <text x="592" y="232" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="600" fill="#202A35">67</text>
-  <text x="592" y="252" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#6E7B8B">Best streak 11d</text>
-  <line x1="44" y1="280" x2="796" y2="280" stroke="#DCE3EC"/>
-  <text x="44" y="299" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#6E7B8B">profile-skin // verified GitHub profile s…</text>
-  <text x="796" y="299" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#6E7B8B">2026-12-27 19:01</text>
-
-<rect class="nordic-minimal-overview-anim-fade" x="20" y="6" width="800" height="2.5" rx="1.25" fill="#5B8E7D"/>
-  <circle class="nordic-minimal-overview-anim-fade" cx="822" cy="16" r="4" fill="#34495E"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="336" viewBox="0 0 840 336" role="img" aria-labelledby="term-overview-title term-overview-desc">
+  <title id="term-overview-title">Thilak Puthanikar (@ThilakPuthanikar) — Overview [Systems Terminal]</title>
+  <desc id="term-overview-desc">Sanitized GitHub overview card rendered with Systems Terminal for data period 2025-12-28 to 2026-12-27.</desc>
+  <rect x="0" y="0" width="840" height="336" rx="10" fill="#0D1117" stroke="#30363D"/>
+  <rect x="0" y="0" width="840" height="36" rx="10" fill="#161B22"/>
+  <rect x="0" y="24" width="840" height="12" fill="#161B22"/>
+  <line x1="0" y1="36" x2="840" y2="36" stroke="#30363D"/>
+  <circle cx="20" cy="18" r="5.5" fill="#FF5F56"/>
+  <circle cx="38" cy="18" r="5.5" fill="#FFBD2E"/>
+  <circle cx="56" cy="18" r="5.5" fill="#27C93F"/>
+  <text x="420" y="22" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#8B949E">ThilakPuthanikar@github: ~/profile-skin (overview)</text>
+  <text x="22" y="60" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#3FB950">$ gh stats --overview --scope=owned --include-private-aggregates</text>
+  <line x1="22" y1="70" x2="818" y2="70" stroke="#21262D" stroke-dasharray="4 3"/>
+  <text x="24" y="92" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#58A6FF">USER     : Thilak Puthanikar (@ThilakPuthanikar)</text>
+  <text x="24" y="112" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#C9D1D9">PROFILE  : Software &amp; Web Systems Builder</text>
+  <text x="24" y="132" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#C9D1D9">MEMBER   : since 2024 | followers: 0 | tz: Asia/Kolkata</text>
+  <rect x="24" y="148" width="390" height="58" rx="4" fill="#161B22" stroke="#30363D"/>
+  <text x="36" y="168" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#3FB950">&gt; repositories</text>
+  <text x="36" y="192" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="18" font-weight="700" fill="#C9D1D9">13</text>
+  <text x="400" y="192" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#8B949E">4 public · 9 private</text>
+  <rect x="424" y="148" width="390" height="58" rx="4" fill="#161B22" stroke="#30363D"/>
+  <text x="436" y="168" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#3FB950">&gt; 365d contributions</text>
+  <text x="436" y="192" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="18" font-weight="700" fill="#C9D1D9">230</text>
+  <text x="800" y="192" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#8B949E">245 lifetime</text>
+  <rect x="24" y="216" width="390" height="58" rx="4" fill="#161B22" stroke="#30363D"/>
+  <text x="36" y="236" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#3FB950">&gt; stars received</text>
+  <text x="36" y="260" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="18" font-weight="700" fill="#C9D1D9">0</text>
+  <text x="400" y="260" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#8B949E">0 forks received</text>
+  <rect x="424" y="216" width="390" height="58" rx="4" fill="#161B22" stroke="#30363D"/>
+  <text x="436" y="236" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#3FB950">&gt; active days</text>
+  <text x="436" y="260" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="18" font-weight="700" fill="#C9D1D9">67</text>
+  <text x="800" y="260" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#8B949E">Best streak 11d</text>
+  <text x="24" y="294" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#D29922">Issues: 0 / 0  |  PRs: 0 / 0  |  Reviews: 0</text>
+  <rect x="0" y="308" width="840" height="28" rx="10" fill="#161B22"/>
+  <rect x="0" y="308" width="840" height="10" fill="#161B22"/>
+  <line x1="0" y1="308" x2="840" y2="308" stroke="#30363D"/>
+  <text x="20" y="326" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#3FB950">[exit 0] synced: 2026-12-28 03:55</text>
+  <text x="820" y="326" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#8B949E">profile-skin // verified GitHub profile s…</text>
 </svg>
