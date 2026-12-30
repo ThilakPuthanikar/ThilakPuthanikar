@@ -53,7 +53,6 @@ Building practical web applications, interactive browser experiences, and self-o
 
 <img src="./assets/profile-skin/gif/featured-projects.gif" alt="Thilak Puthanikar Featured Projects" width="100%" />
 
-- `[JavaScript]` [**surprise**](https://github.com/ThilakPuthanikar/surprise) (★ 0 · ⑂ 0)
 - `[JavaScript]` [**Bangalore-Explorer**](https://github.com/ThilakPuthanikar/Bangalore-Explorer) (★ 0 · ⑂ 0) · [Live](https://thilakputhanikar.github.io/Bangalore-Explorer/)
 
 <!-- ──────────────────────────────────────────────────────────────────── -->

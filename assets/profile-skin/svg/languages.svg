@@ -15,7 +15,7 @@
   <text x="46" y="98" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#C9D1D9">TypeScript      </text>
   <text x="230" y="98" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#3178c6">[█████████████░░░░░░░░░░░]</text>
   <text x="690" y="98" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#8B949E">4.3 MB</text>
-  <text x="808" y="98" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#3FB950">54.8%</text>
+  <text x="808" y="98" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#3FB950">55.5%</text>
   <circle cx="32" cy="126" r="4.5" fill="#e34c26"/>
   <text x="46" y="130" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#C9D1D9">HTML            </text>
   <text x="230" y="130" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#e34c26">[█████░░░░░░░░░░░░░░░░░░░]</text>
@@ -25,17 +25,17 @@
   <text x="46" y="162" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#C9D1D9">Python          </text>
   <text x="230" y="162" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#3572A5">[███░░░░░░░░░░░░░░░░░░░░░]</text>
   <text x="690" y="162" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#8B949E">853.7 KB</text>
-  <text x="808" y="162" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#3FB950">10.7%</text>
+  <text x="808" y="162" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#3FB950">10.9%</text>
   <circle cx="32" cy="190" r="4.5" fill="#f1e05a"/>
   <text x="46" y="194" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#C9D1D9">JavaScript      </text>
   <text x="230" y="194" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#f1e05a">[██░░░░░░░░░░░░░░░░░░░░░░]</text>
-  <text x="690" y="194" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#8B949E">634.7 KB</text>
-  <text x="808" y="194" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#3FB950">8.0%</text>
+  <text x="690" y="194" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#8B949E">588.3 KB</text>
+  <text x="808" y="194" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#3FB950">7.5%</text>
   <circle cx="32" cy="222" r="4.5" fill="#663399"/>
   <text x="46" y="226" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#C9D1D9">CSS             </text>
   <text x="230" y="226" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#663399">[█░░░░░░░░░░░░░░░░░░░░░░░]</text>
-  <text x="690" y="226" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#8B949E">235.1 KB</text>
-  <text x="808" y="226" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#3FB950">3.0%</text>
+  <text x="690" y="226" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#8B949E">201.5 KB</text>
+  <text x="808" y="226" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#3FB950">2.6%</text>
   <circle cx="32" cy="254" r="4.5" fill="#4F5D95"/>
   <text x="46" y="258" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#C9D1D9">PHP             </text>
   <text x="230" y="258" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#4F5D95">[░░░░░░░░░░░░░░░░░░░░░░░░]</text>
@@ -49,6 +49,6 @@
   <rect x="0" y="308" width="840" height="28" rx="10" fill="#161B22"/>
   <rect x="0" y="308" width="840" height="10" fill="#161B22"/>
   <line x1="0" y1="308" x2="840" y2="308" stroke="#30363D"/>
-  <text x="20" y="326" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#3FB950">[exit 0] synced: 2026-12-30 12:14</text>
+  <text x="20" y="326" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#3FB950">[exit 0] synced: 2026-12-31 01:11</text>
   <text x="820" y="326" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#8B949E">profile-skin // verified GitHub profile s…</text>
 </svg>

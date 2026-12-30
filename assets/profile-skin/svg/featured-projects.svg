@@ -10,22 +10,13 @@
   <circle cx="52" cy="16" r="5" fill="#27C93F"/>
   <text x="28" y="56" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#3FB950">$ gh repo list ThilakPuthanikar --featured</text>
   <text x="812" y="56" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#8B949E">PUBLIC REPOSITORIES ONLY</text>
-  <rect x="28" y="76" width="387" height="92" rx="6" fill="#161B22" stroke="#30363D"/>
+  <rect x="28" y="76" width="788" height="92" rx="6" fill="#161B22" stroke="#30363D"/>
   <rect x="28" y="76" width="4" height="92" rx="2" fill="#f1e05a"/>
   <g transform="translate(42, 88) scale(0.875)" fill="#3FB950"><path d="M3 2.5A1.5 1.5 0 0 1 4.5 1H13v13.5H4.5A1.5 1.5 0 0 1 3 13V2.5Zm1.5-.5a.5.5 0 0 0-.5.5V11h8V2H4.5ZM4 12v1a.5.5 0 0 0 .5.5H12V12H4Z"/></g>
-  <text x="62" y="100" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="700" fill="#C9D1D9">surprise</text>
-  <text x="401" y="99" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#58A6FF">★ 0  ⑂ 0</text>
+  <text x="62" y="100" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="700" fill="#C9D1D9">Bangalore-Explorer</text>
+  <text x="802" y="99" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#58A6FF">★ 0  ⑂ 0</text>
   <text x="42" y="121" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#8B949E">Public open-source repository.</text>
   <circle cx="46" cy="148" r="4" fill="#f1e05a"/>
   <text x="56" y="152" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#D29922">JavaScript</text>
-  <text x="401" y="152" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#8B949E">github.com/ThilakPuthanikar/surprise</text>
-  <rect x="429" y="76" width="387" height="92" rx="6" fill="#161B22" stroke="#30363D"/>
-  <rect x="429" y="76" width="4" height="92" rx="2" fill="#f1e05a"/>
-  <g transform="translate(443, 88) scale(0.875)" fill="#3FB950"><path d="M3 2.5A1.5 1.5 0 0 1 4.5 1H13v13.5H4.5A1.5 1.5 0 0 1 3 13V2.5Zm1.5-.5a.5.5 0 0 0-.5.5V11h8V2H4.5ZM4 12v1a.5.5 0 0 0 .5.5H12V12H4Z"/></g>
-  <text x="463" y="100" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="700" fill="#C9D1D9">Bangalore-Explorer</text>
-  <text x="802" y="99" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#58A6FF">★ 0  ⑂ 0</text>
-  <text x="443" y="121" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#8B949E">Public open-source repository.</text>
-  <circle cx="447" cy="148" r="4" fill="#f1e05a"/>
-  <text x="457" y="152" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#D29922">JavaScript</text>
-  <text x="802" y="152" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#8B949E">github.com/ThilakPuthanikar/Bangalo…</text>
+  <text x="802" y="152" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#8B949E">github.com/ThilakPuthanikar/Bangalore-Explorer</text>
 </svg>

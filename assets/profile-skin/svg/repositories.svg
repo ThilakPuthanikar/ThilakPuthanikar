@@ -11,7 +11,7 @@
   <text x="420" y="22" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#8B949E">ThilakPuthanikar@github: ~/profile-skin (repositori…</text>
   <text x="22" y="60" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#3FB950">$ gh repo list --visibility=aggregate --top-public</text>
   <line x1="22" y1="70" x2="818" y2="70" stroke="#21262D" stroke-dasharray="4 3"/>
-  <text x="24" y="94" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#C9D1D9">total=13  public=4  private=9  original=12  forks=1  stars=0</text>
+  <text x="24" y="94" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#C9D1D9">total=12  public=3  private=9  original=11  forks=1  stars=0</text>
   <text x="24" y="118" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#8B949E">PERMISSIONS       LANG            STARS    FORKS    NAME (PUBLIC TOP)</text>
   <line x1="24" y1="126" x2="816" y2="126" stroke="#30363D"/>
   <text x="24" y="152" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#3FB950">drwxr-xr-x</text>
@@ -23,15 +23,10 @@
   <text x="150" y="186" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#f1e05a">JavaScript</text>
   <text x="326" y="186" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#D29922">★0</text>
   <text x="396" y="186" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#8B949E">⑂0</text>
-  <text x="430" y="186" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#C9D1D9">surprise</text>
-  <text x="24" y="220" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#3FB950">drwxr-xr-x</text>
-  <text x="150" y="220" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#f1e05a">JavaScript</text>
-  <text x="326" y="220" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#D29922">★0</text>
-  <text x="396" y="220" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#8B949E">⑂0</text>
-  <text x="430" y="220" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#C9D1D9">Bangalore-Explorer</text>
+  <text x="430" y="186" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#C9D1D9">Bangalore-Explorer</text>
   <rect x="0" y="308" width="840" height="28" rx="10" fill="#161B22"/>
   <rect x="0" y="308" width="840" height="10" fill="#161B22"/>
   <line x1="0" y1="308" x2="840" y2="308" stroke="#30363D"/>
-  <text x="20" y="326" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#3FB950">[exit 0] synced: 2026-12-30 12:14</text>
+  <text x="20" y="326" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#3FB950">[exit 0] synced: 2026-12-31 01:11</text>
   <text x="820" y="326" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#8B949E">profile-skin // verified GitHub profile s…</text>
 </svg>
