@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="336" viewBox="0 0 840 336" role="img" aria-labelledby="term-languages-title term-languages-desc">
   <title id="term-languages-title">Thilak Puthanikar (@ThilakPuthanikar) — Programming Languages [Systems Terminal]</title>
-  <desc id="term-languages-desc">Sanitized GitHub programming languages card rendered with Systems Terminal for data period 2025-12-30 to 2026-12-29.</desc>
+  <desc id="term-languages-desc">Sanitized GitHub programming languages card rendered with Systems Terminal for data period 2025-12-31 to 2026-12-30.</desc>
   <rect x="0" y="0" width="840" height="336" rx="10" fill="#0D1117" stroke="#30363D"/>
   <rect x="0" y="0" width="840" height="36" rx="10" fill="#161B22"/>
   <rect x="0" y="24" width="840" height="12" fill="#161B22"/>
@@ -49,6 +49,6 @@
   <rect x="0" y="308" width="840" height="28" rx="10" fill="#161B22"/>
   <rect x="0" y="308" width="840" height="10" fill="#161B22"/>
   <line x1="0" y1="308" x2="840" y2="308" stroke="#30363D"/>
-  <text x="20" y="326" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#3FB950">[exit 0] synced: 2026-12-30 01:36</text>
+  <text x="20" y="326" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#3FB950">[exit 0] synced: 2026-12-30 12:14</text>
   <text x="820" y="326" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#8B949E">profile-skin // verified GitHub profile s…</text>
 </svg>
