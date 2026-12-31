@@ -73,7 +73,7 @@
   <text x="48" y="316" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#8B949E">Rolling window active days: 68</text>
   <rect x="296" y="280" width="248" height="52" rx="6" fill="#1F2630" stroke="#30363D"/>
   <text x="306" y="298" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#58A6FF">Peak Year: 2026</text>
-  <text x="306" y="316" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#8B949E">230 recorded contributions</text>
+  <text x="306" y="316" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#8B949E">231 recorded contributions</text>
   <rect x="554" y="280" width="248" height="52" rx="6" fill="#1F2630" stroke="#30363D"/>
   <text x="564" y="298" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#58A6FF">Snapshot Trajectory (+45)</text>
   <text x="564" y="316" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#8B949E">2026-12-17 -&gt; 2026-12-31 rolling …</text>
