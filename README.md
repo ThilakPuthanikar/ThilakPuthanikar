@@ -1,33 +1,43 @@
 <!-- PROFILE-GENERATOR:START -->
 
-<img src="./assets/profile-skin/avatars/avatar-ascii.png" alt="Thilak Puthanikar Avatar" width="112" />
+<img src="./assets/profile-skin/avatars/avatar-duotone.png" alt="Thilak Puthanikar Avatar" width="112" />
 
 <img src="./assets/profile-skin/gif/hero.gif" alt="Thilak Puthanikar Profile Hero" width="100%" />
 
 <!-- ──────────────────────────────────────────────────────────────────── -->
 
-## $ cat intro.txt
+## // 01. Introduction
 
-```text
 Focused on clean JavaScript and TypeScript engineering, deterministic SVG visualization, and reliable developer tooling.
-```
 
 <!-- ──────────────────────────────────────────────────────────────────── -->
 
-## $ cat about.md
+## // 01b. About Me
 
-```markdown
-# About @ThilakPuthanikar
 Building practical web applications, interactive browser experiences, and self-owned automation systems on GitHub.
-```
 
 <!-- ──────────────────────────────────────────────────────────────────── -->
 
-## $ cat principles.conf
+## // 02. Workspace Stack
 
-- Prefer clean architecture, strict types, and explicit validation over fragile shortcuts.
-- Keep private repository internals strictly isolated from public outputs.
-- Automate repeatable workflows with reproducible configuration and verifiable outputs.
+<img src="./assets/profile-skin/svg/stack.svg" alt="Thilak Puthanikar — // 02. Workspace Stack" width="100%" />
+
+<!-- ──────────────────────────────────────────────────────────────────── -->
+
+## // 03. Featured Projects
+
+<img src="./assets/profile-skin/gif/featured-projects.gif" alt="Thilak Puthanikar Featured Projects" width="100%" />
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/ThilakPuthanikar/Bangalore-Explorer">Bangalore-Explorer</a></strong><br />
+      <sub>Public JavaScript repository</sub><br /><br />
+      <code>JavaScript</code> · ★ 0 · ⑂ 0 · <a href="https://thilakputhanikar.github.io/Bangalore-Explorer/">Live</a>
+    </td>
+    <td width="50%"></td>
+  </tr>
+</table>
 
 <!-- ──────────────────────────────────────────────────────────────────── -->
 
@@ -40,20 +50,6 @@ Building practical web applications, interactive browser experiences, and self-o
 ## Programming Languages
 
 <img src="./assets/profile-skin/gif/languages.gif" alt="Thilak Puthanikar — Programming Languages" width="100%" />
-
-<!-- ──────────────────────────────────────────────────────────────────── -->
-
-## $ env --stack
-
-<img src="./assets/profile-skin/svg/stack.svg" alt="Thilak Puthanikar — $ env --stack" width="100%" />
-
-<!-- ──────────────────────────────────────────────────────────────────── -->
-
-## $ ls -la ./featured-repos
-
-<img src="./assets/profile-skin/gif/featured-projects.gif" alt="Thilak Puthanikar Featured Projects" width="100%" />
-
-- `[JavaScript]` [**Bangalore-Explorer**](https://github.com/ThilakPuthanikar/Bangalore-Explorer) (★ 0 · ⑂ 0) · [Live](https://thilakputhanikar.github.io/Bangalore-Explorer/)
 
 <!-- ──────────────────────────────────────────────────────────────────── -->
 
@@ -99,10 +95,18 @@ Building practical web applications, interactive browser experiences, and self-o
 
 <!-- ──────────────────────────────────────────────────────────────────── -->
 
+## // 05. Principles
+
+- Prefer clean architecture, strict types, and explicit validation over fragile shortcuts.
+- Keep private repository internals strictly isolated from public outputs.
+- Automate repeatable workflows with reproducible configuration and verifiable outputs.
+
+<!-- ──────────────────────────────────────────────────────────────────── -->
+
 <img src="./assets/profile-skin/gif/footer.gif" alt="Thilak Puthanikar Footer" width="100%" />
 
 <p align="center"><a href="https://github.com/ThilakPuthanikar"><strong>GitHub</strong></a> &nbsp;·&nbsp; <a href="https://thilak.is-a.dev"><strong>Portfolio</strong></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/thilak-puthanikar-7a1148387"><strong>LinkedIn</strong></a> &nbsp;·&nbsp; <a href="https://www.instagram.com/thilak_vp_69"><strong>Instagram</strong></a> &nbsp;·&nbsp; <a href="https://thilakputhanikar.github.io/Bangalore-Explorer/"><strong>Bangalore Explorer</strong></a></p>
 
-<sub><code>[exit 0]</code> · Template: <code>systems-terminal</code> · Generated 2027-01-01</sub>
+<sub>Generated automatically from verified GitHub profile data via profile-skin. — <em>Tokyo Night</em> (2027-01-02)</sub>
 
 <!-- PROFILE-GENERATOR:END -->

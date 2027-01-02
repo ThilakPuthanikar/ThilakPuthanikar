@@ -1,62 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="336" viewBox="0 0 840 336" role="img" aria-labelledby="term-insights-title term-insights-desc">
-  <title id="term-insights-title">Thilak Puthanikar (@ThilakPuthanikar) — Development Insights [Systems Terminal]</title>
-  <desc id="term-insights-desc">Sanitized GitHub development insights card rendered with Systems Terminal for data period 2026-01-02 to 2027-01-01.</desc>
-  <rect x="0" y="0" width="840" height="336" rx="10" fill="#0D1117" stroke="#30363D"/>
-  <rect x="0" y="0" width="840" height="36" rx="10" fill="#161B22"/>
-  <rect x="0" y="24" width="840" height="12" fill="#161B22"/>
-  <line x1="0" y1="36" x2="840" y2="36" stroke="#30363D"/>
-  <circle cx="20" cy="18" r="5.5" fill="#FF5F56"/>
-  <circle cx="38" cy="18" r="5.5" fill="#FFBD2E"/>
-  <circle cx="56" cy="18" r="5.5" fill="#27C93F"/>
-  <text x="420" y="22" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#8B949E">ThilakPuthanikar@github: ~/profile-skin (insights)</text>
-  <text x="22" y="60" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#3FB950">$ gh insights --trends --monthly</text>
-  <line x1="22" y1="70" x2="818" y2="70" stroke="#21262D" stroke-dasharray="4 3"/>
-  <text x="24" y="92" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#3FB950">[peak month]</text>
-  <text x="190" y="92" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#C9D1D9">2026-12 (62)</text>
-  <text x="405" y="92" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#8B949E"># Highest 365d monthly output</text>
-  <text x="24" y="116" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#3FB950">[peak weekday]</text>
-  <text x="190" y="116" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#C9D1D9">Wednesday</text>
-  <text x="405" y="116" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#8B949E"># 51 contributions</text>
-  <text x="24" y="140" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#3FB950">[mom activity]</text>
-  <text x="190" y="140" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#C9D1D9">+3.3%</text>
-  <text x="405" y="140" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#8B949E"># Trend: steady</text>
-  <text x="24" y="164" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#3FB950">[snapshot delta]</text>
-  <text x="190" y="164" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#C9D1D9">Active</text>
-  <text x="405" y="164" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#8B949E"># +0 stars · +0 repos</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="326" viewBox="0 0 840 326" role="img" aria-labelledby="tn-insights-title tn-insights-desc">
+  <title id="tn-insights-title">Thilak Puthanikar (@ThilakPuthanikar) — Development Insights [Tokyo Night]</title>
+  <desc id="tn-insights-desc">Sanitized GitHub development insights card rendered with Tokyo Night for data period 2026-01-03 to 2027-01-02.</desc>
+  <defs>
+<linearGradient id="tn-insights-top-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7AA2F7"/>
+      <stop offset="50%" stop-color="#BB9AF7"/>
+      <stop offset="100%" stop-color="#7DCFFF"/>
+    </linearGradient>
+    <linearGradient id="tn-insights-area-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#BB9AF7" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#BB9AF7" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="840" height="326" rx="12" fill="#1A1B26" stroke="#343B58"/>
+  <rect x="0" y="0" width="840" height="38" rx="12" fill="#292E42"/>
+  <rect x="0" y="24" width="840" height="14" fill="#292E42"/>
+  <rect x="16" y="6" width="192" height="32" rx="6" fill="#1A1B26"/>
+  <rect x="16" y="6" width="192" height="2.5" fill="url(#tn-insights-top-grad)"/>
+  <circle cx="32" cy="23" r="4" fill="#7DCFFF"/>
+  <text x="44" y="27" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#C0CAF5">insights.ts</text>
+  <text x="226" y="26" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#7884AD">profile-skin.config.ts</text>
+  <text x="820" y="26" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#BB9AF7">@ThilakPuthanikar</text>
+  <line x1="48" y1="38" x2="48" y2="300" stroke="#292E42"/>
+  <text x="36" y="74" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#7884AD">01</text>
+  <text x="36" y="95" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#7884AD">02</text>
+  <text x="36" y="116" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#7884AD">03</text>
+  <text x="36" y="137" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#7884AD">04</text>
+  <text x="36" y="158" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#7884AD">05</text>
+  <text x="36" y="179" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#7884AD">06</text>
+  <text x="36" y="200" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#7884AD">07</text>
+  <text x="36" y="221" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#7884AD">08</text>
+  <text x="36" y="242" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#7884AD">09</text>
+  <text x="36" y="263" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#7884AD">10</text>
+  <rect x="60" y="52" width="478" height="232" rx="8" fill="#24283B" stroke="#343B58"/>
   <g>
-    <line x1="24" y1="252.0" x2="816" y2="252.0" stroke="#30363D" stroke-width="1" stroke-dasharray="3 3"/>
-    <line x1="24" y1="232.0" x2="816" y2="232.0" stroke="#30363D" stroke-width="1" stroke-dasharray="3 3"/>
-    <line x1="24" y1="212.0" x2="816" y2="212.0" stroke="#30363D" stroke-width="1" stroke-dasharray="3 3"/>
-    <line x1="24" y1="192.0" x2="816" y2="192.0" stroke="#30363D" stroke-width="1" stroke-dasharray="3 3"/>
-    <line x1="24" y1="272" x2="816" y2="272" stroke="#30363D" stroke-width="1"/>
-    <rect x="40.0" y="270.0" width="34.0" height="2.0" rx="1" fill="#3FB950"/>
-    <text x="57.0" y="288" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#8B949E">Feb</text>
-    <rect x="106.0" y="270.0" width="34.0" height="2.0" rx="1" fill="#3FB950"/>
-    <text x="123.0" y="288" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#8B949E">Mar</text>
-    <rect x="172.0" y="270.0" width="34.0" height="2.0" rx="1" fill="#3FB950"/>
-    <text x="189.0" y="288" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#8B949E">Apr</text>
-    <rect x="238.0" y="270.0" width="34.0" height="2.0" rx="1" fill="#3FB950"/>
-    <text x="255.0" y="288" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#8B949E">May</text>
-    <rect x="304.0" y="270.0" width="34.0" height="2.0" rx="1" fill="#3FB950"/>
-    <text x="321.0" y="288" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#8B949E">Jun</text>
-    <rect x="370.0" y="216.5" width="34.0" height="55.5" rx="1" fill="#3FB950"/>
-    <text x="387.0" y="288" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#8B949E">Jul</text>
-    <rect x="436.0" y="217.8" width="34.0" height="54.2" rx="1" fill="#3FB950"/>
-    <text x="453.0" y="288" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#8B949E">Aug</text>
-    <rect x="502.0" y="264.3" width="34.0" height="7.7" rx="1" fill="#3FB950"/>
-    <text x="519.0" y="288" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#8B949E">Sep</text>
-    <rect x="568.0" y="248.8" width="34.0" height="23.2" rx="1" fill="#3FB950"/>
-    <text x="585.0" y="288" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#8B949E">Oct</text>
-    <rect x="634.0" y="194.6" width="34.0" height="77.4" rx="1" fill="#3FB950"/>
-    <text x="651.0" y="288" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#8B949E">Nov</text>
-    <rect x="700.0" y="192.0" width="34.0" height="80.0" rx="1" fill="#58A6FF"/>
-    <text x="717.0" y="288" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#8B949E">Dec</text>
-    <rect x="766.0" y="268.0" width="34.0" height="4.0" rx="1" fill="#3FB950"/>
-    <text x="783.0" y="288" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#8B949E">Jan</text>
+    <line x1="76" y1="242" x2="522" y2="242" stroke="#343B58" stroke-width="1"/>
+    <path d="M 76.0 242.0 L 116.5 242.0 L 157.1 242.0 L 197.6 242.0 L 238.2 242.0 L 278.7 135.2 L 319.3 137.7 L 359.8 227.1 L 400.4 197.3 L 440.9 93.0 L 481.5 88.0 L 522.0 234.5 L 522.0 242 L 76.0 242 Z" fill="url(#tn-insights-area-grad)"/>
+    <path d="M 76.0 242.0 L 116.5 242.0 L 157.1 242.0 L 197.6 242.0 L 238.2 242.0 L 278.7 135.2 L 319.3 137.7 L 359.8 227.1 L 400.4 197.3 L 440.9 93.0 L 481.5 88.0 L 522.0 234.5" fill="none" stroke="#7DCFFF" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="76.0" cy="242.0" r="3.2" fill="#7DCFFF"/>
+    <text x="76.0" y="258" text-anchor="start" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#7884AD">Feb</text>
+    <circle cx="116.5" cy="242.0" r="3.2" fill="#7DCFFF"/>
+    <circle cx="157.1" cy="242.0" r="3.2" fill="#7DCFFF"/>
+    <text x="157.1" y="258" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#7884AD">Apr</text>
+    <circle cx="197.6" cy="242.0" r="3.2" fill="#7DCFFF"/>
+    <circle cx="238.2" cy="242.0" r="3.2" fill="#7DCFFF"/>
+    <text x="238.2" y="258" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#7884AD">Jun</text>
+    <circle cx="278.7" cy="135.2" r="3.2" fill="#7DCFFF"/>
+    <circle cx="319.3" cy="137.7" r="3.2" fill="#7DCFFF"/>
+    <text x="319.3" y="258" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#7884AD">Aug</text>
+    <circle cx="359.8" cy="227.1" r="3.2" fill="#7DCFFF"/>
+    <circle cx="400.4" cy="197.3" r="3.2" fill="#7DCFFF"/>
+    <text x="400.4" y="258" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#7884AD">Oct</text>
+    <circle cx="440.9" cy="93.0" r="3.2" fill="#7DCFFF"/>
+    <circle cx="481.5" cy="88.0" r="3.2" fill="#7DCFFF"/>
+    <text x="481.5" y="88.0" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" font-weight="600" fill="#7DCFFF">62</text>
+    <text x="481.5" y="258" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#7884AD">Dec</text>
+    <circle cx="522.0" cy="234.5" r="3.2" fill="#7DCFFF"/>
+    <text x="522.0" y="258" text-anchor="end" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#7884AD">Jan</text>
   </g>
-  <rect x="0" y="308" width="840" height="28" rx="10" fill="#161B22"/>
-  <rect x="0" y="308" width="840" height="10" fill="#161B22"/>
-  <line x1="0" y1="308" x2="840" y2="308" stroke="#30363D"/>
-  <text x="20" y="326" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#3FB950">[exit 0] synced: 2027-01-02 01:28</text>
-  <text x="820" y="326" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#8B949E">profile-skin // verified GitHub profile s…</text>
+  <rect x="550" y="52" width="270" height="52" rx="8" fill="#24283B" stroke="#343B58"/>
+  <text x="564" y="72" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#BB9AF7">Peak Month</text>
+  <text x="806" y="73" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#7DCFFF">2026-12 (62)</text>
+  <text x="564" y="92" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#7884AD">Highest 365d monthly output</text>
+  <rect x="550" y="112" width="270" height="52" rx="8" fill="#24283B" stroke="#343B58"/>
+  <text x="564" y="132" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#BB9AF7">Peak Weekday</text>
+  <text x="806" y="133" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#7DCFFF">Wednesday</text>
+  <text x="564" y="152" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#7884AD">51 contributions</text>
+  <rect x="550" y="172" width="270" height="52" rx="8" fill="#24283B" stroke="#343B58"/>
+  <text x="564" y="192" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#BB9AF7">MoM Activity</text>
+  <text x="806" y="193" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#7DCFFF">+3.3%</text>
+  <text x="564" y="212" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#7884AD">Trend: steady</text>
+  <rect x="550" y="232" width="270" height="52" rx="8" fill="#24283B" stroke="#343B58"/>
+  <text x="564" y="252" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#BB9AF7">Snapshot Delta</text>
+  <text x="806" y="253" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#7DCFFF">Active</text>
+  <text x="564" y="272" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#7884AD">+0 stars · +0 repos</text>
+  <rect x="0" y="300" width="840" height="26" rx="12" fill="#292E42"/>
+  <rect x="0" y="300" width="840" height="10" fill="#292E42"/>
+  <rect x="0" y="300" width="78" height="26" fill="#7AA2F7"/>
+  <text x="39" y="317" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#0F172A">NORMAL</text>
+  <text x="92" y="317" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#7884AD">UTF-8  ·  TypeScript  ·  Thilak Puthanikar</text>
+  <text x="822" y="317" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#7DCFFF">2027-01-02 12:09</text>
 </svg>
