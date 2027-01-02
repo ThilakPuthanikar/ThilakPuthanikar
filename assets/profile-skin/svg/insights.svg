@@ -35,8 +35,8 @@
   <rect x="60" y="52" width="478" height="232" rx="8" fill="#24283B" stroke="#343B58"/>
   <g>
     <line x1="76" y1="242" x2="522" y2="242" stroke="#343B58" stroke-width="1"/>
-    <path d="M 76.0 242.0 L 116.5 242.0 L 157.1 242.0 L 197.6 242.0 L 238.2 242.0 L 278.7 135.2 L 319.3 137.7 L 359.8 227.1 L 400.4 197.3 L 440.9 93.0 L 481.5 88.0 L 522.0 234.5 L 522.0 242 L 76.0 242 Z" fill="url(#tn-insights-area-grad)"/>
-    <path d="M 76.0 242.0 L 116.5 242.0 L 157.1 242.0 L 197.6 242.0 L 238.2 242.0 L 278.7 135.2 L 319.3 137.7 L 359.8 227.1 L 400.4 197.3 L 440.9 93.0 L 481.5 88.0 L 522.0 234.5" fill="none" stroke="#7DCFFF" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 76.0 242.0 L 116.5 242.0 L 157.1 242.0 L 197.6 242.0 L 238.2 242.0 L 278.7 135.2 L 319.3 137.7 L 359.8 227.1 L 400.4 197.3 L 440.9 93.0 L 481.5 88.0 L 522.0 232.1 L 522.0 242 L 76.0 242 Z" fill="url(#tn-insights-area-grad)"/>
+    <path d="M 76.0 242.0 L 116.5 242.0 L 157.1 242.0 L 197.6 242.0 L 238.2 242.0 L 278.7 135.2 L 319.3 137.7 L 359.8 227.1 L 400.4 197.3 L 440.9 93.0 L 481.5 88.0 L 522.0 232.1" fill="none" stroke="#7DCFFF" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
     <circle cx="76.0" cy="242.0" r="3.2" fill="#7DCFFF"/>
     <text x="76.0" y="258" text-anchor="start" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#7884AD">Feb</text>
     <circle cx="116.5" cy="242.0" r="3.2" fill="#7DCFFF"/>
@@ -55,7 +55,7 @@
     <circle cx="481.5" cy="88.0" r="3.2" fill="#7DCFFF"/>
     <text x="481.5" y="88.0" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" font-weight="600" fill="#7DCFFF">62</text>
     <text x="481.5" y="258" text-anchor="middle" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#7884AD">Dec</text>
-    <circle cx="522.0" cy="234.5" r="3.2" fill="#7DCFFF"/>
+    <circle cx="522.0" cy="232.1" r="3.2" fill="#7DCFFF"/>
     <text x="522.0" y="258" text-anchor="end" font-family="&apos;JetBrains Mono&apos;, &apos;SFMono-Regular&apos;, Consolas, &apos;Liberation Mono&apos;, Menlo, monospace" font-size="10" fill="#7884AD">Jan</text>
   </g>
   <rect x="550" y="52" width="270" height="52" rx="8" fill="#24283B" stroke="#343B58"/>
@@ -79,5 +79,5 @@
   <rect x="0" y="300" width="78" height="26" fill="#7AA2F7"/>
   <text x="39" y="317" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#0F172A">NORMAL</text>
   <text x="92" y="317" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#7884AD">UTF-8  ·  TypeScript  ·  Thilak Puthanikar</text>
-  <text x="822" y="317" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#7DCFFF">2027-01-02 12:09</text>
+  <text x="822" y="317" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#7DCFFF">2027-01-03 00:01</text>
 </svg>

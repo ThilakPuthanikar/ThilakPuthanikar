@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T06:39:44.674Z",
+  "generatedAt": "2027-01-02T18:31:55.498Z",
   "templateId": "tokyo-night",
   "themeId": "dracula",
   "assetLayout": "typed",
@@ -15,14 +15,14 @@
     {
       "path": "gif/companion-studio.gif",
       "kind": "gif",
-      "sha256": "45808bba14f40eee452edf42e2dbbbdd8929c4235b296f0cf511132ce8d45da7",
-      "bytes": 364309
+      "sha256": "f16d08c703c31eb08a73744c95ae86b2527b1b014b0559f5a485056ab077a455",
+      "bytes": 358237
     },
     {
       "path": "gif/contributions.gif",
       "kind": "gif",
-      "sha256": "59638f2a665697698a94c54f0ebd23d320830989d5b26ab4a734a8ffb2b68228",
-      "bytes": 15875
+      "sha256": "b75fe271a2f3be48f3eafcafc1104e053c75615b6fa1695b50c195de6a6b61eb",
+      "bytes": 15887
     },
     {
       "path": "gif/creative-project-map.gif",
@@ -39,8 +39,8 @@
     {
       "path": "gif/footer.gif",
       "kind": "gif",
-      "sha256": "f8fed43a13e6cabffef032e1177faa7952eb24545584f649bd0557f125146bc6",
-      "bytes": 15363
+      "sha256": "8d767297bf036ec7c3a542ac547a9927a0467ad4e1b6bf4e6fb86bfe75792849",
+      "bytes": 15379
     },
     {
       "path": "gif/hero.gif",
@@ -51,31 +51,31 @@
     {
       "path": "gif/insights.gif",
       "kind": "gif",
-      "sha256": "e4cb3b5a2090257f8ffc96ad0b8ad9eb206e3fe0bb90e3b2c6cae03e64ae7a1e",
-      "bytes": 19602
+      "sha256": "d45756dd04e5eb18010a9bf90a2a7101efbc45ba17d89b95b7958a9a1a4951cf",
+      "bytes": 19607
     },
     {
       "path": "gif/languages.gif",
       "kind": "gif",
-      "sha256": "16a68ae4e9bb7f485d5f426612fd779a6212d4668f49d73f5bc28cbf977759d6",
-      "bytes": 16902
+      "sha256": "37e1204a65d0b463ae5dc63e987cbf950479d978705c27291b3a8bdf9ffc10e0",
+      "bytes": 16918
     },
     {
       "path": "gif/overview.gif",
       "kind": "gif",
-      "sha256": "df4fccd5f3ba37deccfb29e534d96ee6a12d8333e973bcadcbad220dbb624134",
-      "bytes": 18947
+      "sha256": "22b95d04fac91afff092a1df0ac60081474f3e0dc90a186ffb763892467e088e",
+      "bytes": 18971
     },
     {
       "path": "gif/repositories.gif",
       "kind": "gif",
-      "sha256": "5cc18def54430f45ecdb6431fb1e87ff56af5b4bf79e721fd406f10c532ba656",
-      "bytes": 13502
+      "sha256": "167cfd1b982bdb1491518d21ed46d83385ab0f629a4248abe0d985c4c18a36c8",
+      "bytes": 13517
     },
     {
       "path": "svg/contributions.svg",
       "kind": "svg",
-      "sha256": "7225604a2e25f818fdf848c8453aebd2b672308e1d52654299cb68e6bfb52a04",
+      "sha256": "c75ba4956ead1e2741d217cf782ef9ebf1331aadb420f649317769deeb3b75af",
       "bytes": 36792
     },
     {
@@ -93,7 +93,7 @@
     {
       "path": "svg/footer.svg",
       "kind": "svg",
-      "sha256": "bf7ddd2526eeb74401067d4ca590c6e43393d5d85cfa72c5e709491052c2de21",
+      "sha256": "d8b2b19887683d46c9f3fa0a2e4d9f67763d8e5fc01b31c0d4038ba85f4c2274",
       "bytes": 6875
     },
     {
@@ -105,25 +105,25 @@
     {
       "path": "svg/insights.svg",
       "kind": "svg",
-      "sha256": "3aac08e31bf067750752ebd0f67a37444e012a77358a2d4e22d9dbf940f1007a",
+      "sha256": "2fc0405f146862c177bdf74b49a0a11a79eb0a5baef32b0ea8014a2802ebdcaf",
       "bytes": 10232
     },
     {
       "path": "svg/languages.svg",
       "kind": "svg",
-      "sha256": "3e9598dcb91f4e614a6ff571751c634268a2e3628c3cac2fd84a6d9c3cd39a48",
+      "sha256": "2a9254ba7a4c9a182e814122c4822e79dc3b35ba5b4b379e2e0eb54942e4bae7",
       "bytes": 10035
     },
     {
       "path": "svg/overview.svg",
       "kind": "svg",
-      "sha256": "53c23d0257f1dc97e055b4322031f2bb5e1eddd8890bf9202c1186ee5d337c37",
+      "sha256": "3362769a7725cfd00237890586c40c0af929c30194798e30f7fce2ed79ec15f6",
       "bytes": 8568
     },
     {
       "path": "svg/repositories.svg",
       "kind": "svg",
-      "sha256": "25f9237fbdd98e26e51e7a0803632c6eef2e6b576372833894bc883249266f27",
+      "sha256": "93dec9f5bc3b7bc905b1805aa6e0cc6cbce6051ded355544ce8f8e4f34fe5291",
       "bytes": 6213
     },
     {
@@ -135,8 +135,8 @@
     {
       "path": "svg/wrapped-2027.svg",
       "kind": "svg",
-      "sha256": "67d0f170f0e1ce45f9b648c43740d39c7f65b6296e9d25be35805e9a13e7850a",
-      "bytes": 7207
+      "sha256": "cb6eab4bc3eafcb4f947ace25fd29bf987bf8308d5a7cbd0bce1fc64cb048863",
+      "bytes": 7201
     }
   ]
 }
